@@ -1,0 +1,27 @@
+{
+  "id": "illustration.tag",
+  "label": "报价",
+  "aliases": [
+    "比价"
+  ],
+  "source": "Geetimer · 六帧图二矢量源",
+  "rights": "project-reuse",
+  "defaultVariant": "amber",
+  "variants": {
+    "blue": {
+      "file": "blue.svg",
+      "format": "svg",
+      "sha256": "38c1ce4c7889aab62b8d25b86c64ec03f7d1cd58b69753e932471e2356f97ce3"
+    },
+    "amber": {
+      "file": "amber.svg",
+      "format": "svg",
+      "sha256": "fb5d522ec853f85bfb3283bd1f29455b752f1f6053b47ea046ba352fe23e5689"
+    },
+    "mint": {
+      "file": "mint.svg",
+      "format": "svg",
+      "sha256": "4433aaa1709a9a5c260845b65fe8a55a2e0d1fb12ac8b35f5f0a22eb2b60f923"
+    }
+  }
+}

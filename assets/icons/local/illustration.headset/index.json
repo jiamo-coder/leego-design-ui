@@ -1,0 +1,27 @@
+{
+  "id": "illustration.headset",
+  "label": "客服",
+  "aliases": [
+    "耳麦"
+  ],
+  "source": "Geetimer · 六帧图二矢量源",
+  "rights": "project-reuse",
+  "defaultVariant": "amber",
+  "variants": {
+    "blue": {
+      "file": "blue.svg",
+      "format": "svg",
+      "sha256": "7f63039c3ff47722c5dbede7ae7a2568640e3e6374a4c44a38db5a4ac3a4d130"
+    },
+    "amber": {
+      "file": "amber.svg",
+      "format": "svg",
+      "sha256": "ca044eab11cbcfe4ca701a62b5261abef63bfcc234b572ff27528c85a2917978"
+    },
+    "mint": {
+      "file": "mint.svg",
+      "format": "svg",
+      "sha256": "cc99f946eeeb95c05feaeaef0f6a2875c7c85faebb05eaec852b837d52f0c697"
+    }
+  }
+}

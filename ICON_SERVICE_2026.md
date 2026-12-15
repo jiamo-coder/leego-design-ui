@@ -8,13 +8,13 @@
 
 ## 选择与复用
 
-官网图标库： https://smalltypeui.qiaokiai.com/skills/leego-design-ui/site/icons
+官网图标库： https://igoodthings.qiaokiai.com/skills/leego-design-ui/site/icons
 
-接入文档： https://smalltypeui.qiaokiai.com/skills/leego-design-ui/site/icons/docs
+接入文档： https://igoodthings.qiaokiai.com/skills/leego-design-ui/site/icons/docs
 
 先按语义查询目录与稳定 ID，使用真实存在的版本，不重画已采纳品牌，不为每个业务项目复制整套资产。兼容的历史 Skill 资产暂保留；新项目首选远程图像与本地小适配器。没有远程能力时使用关键本地回退，不阻塞主要任务。
 
-API 根地址：`https://smalltypeui.qiaokiai.com/skills/leego-design-ui/site/icon-api/v1`。
+API 根地址：`https://igoodthings.qiaokiai.com/skills/leego-design-ui/site/icon-api/v1`。
 
 | GET 路径 | 结果与缓存 |
 |---|---|
@@ -32,7 +32,7 @@ API 根地址：`https://smalltypeui.qiaokiai.com/skills/leego-design-ui/site/ic
 单张静态 HTML 可用稳定链接：
 
 ```html
-<img src="https://smalltypeui.qiaokiai.com/skills/leego-design-ui/site/icon-api/v1/icons/skill.leego-ui/app"
+<img src="https://igoodthings.qiaokiai.com/skills/leego-design-ui/site/icon-api/v1/icons/skill.leego-ui/app"
      width="40" height="40" alt="Leego UI" />
 ```
 

@@ -1,0 +1,27 @@
+{
+  "id": "illustration.layers",
+  "label": "图层",
+  "aliases": [
+    "接入"
+  ],
+  "source": "Geetimer · 六帧图二矢量源",
+  "rights": "project-reuse",
+  "defaultVariant": "blue",
+  "variants": {
+    "blue": {
+      "file": "blue.svg",
+      "format": "svg",
+      "sha256": "9c8dbd17891ada6dc3f28a3939c0463d2c6b6c6e4741e3dacce5664a09d70d04"
+    },
+    "amber": {
+      "file": "amber.svg",
+      "format": "svg",
+      "sha256": "9bda555e09da0cb02ea4bcd100848de20e06402fb98c8a99c35a202e51f3da42"
+    },
+    "mint": {
+      "file": "mint.svg",
+      "format": "svg",
+      "sha256": "98d2bc70935c26339271b0f8e2a9e23f5ced3d84922a0e54336f9c28df91b372"
+    }
+  }
+}

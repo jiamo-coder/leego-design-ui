@@ -1,0 +1,27 @@
+{
+  "id": "illustration.receipt",
+  "label": "票据",
+  "aliases": [
+    "订单"
+  ],
+  "source": "Leego UI · 经营插图扩展",
+  "rights": "project-reuse",
+  "defaultVariant": "blue",
+  "variants": {
+    "blue": {
+      "file": "blue.svg",
+      "format": "svg",
+      "sha256": "b25b25d6beb5f980e07f92346c803fb2d17cc9f4bb51074054108e3ee27fa24b"
+    },
+    "amber": {
+      "file": "amber.svg",
+      "format": "svg",
+      "sha256": "ec63aca58063505ab6c165ca1e778864c73bc5035bc0ab6174b64ca05464e65a"
+    },
+    "mint": {
+      "file": "mint.svg",
+      "format": "svg",
+      "sha256": "11c77fe34f35f29e9653d9c62d7cef892f7396a9a4a796e5f2882716f88db541"
+    }
+  }
+}

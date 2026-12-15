@@ -1,0 +1,27 @@
+{
+  "id": "illustration.calendar",
+  "label": "日历",
+  "aliases": [
+    "排期"
+  ],
+  "source": "Leego UI · 经营插图扩展",
+  "rights": "project-reuse",
+  "defaultVariant": "blue",
+  "variants": {
+    "blue": {
+      "file": "blue.svg",
+      "format": "svg",
+      "sha256": "28d352709ada830596b657b2ba447b10158227fae3ce6c7cea114163da9029a6"
+    },
+    "amber": {
+      "file": "amber.svg",
+      "format": "svg",
+      "sha256": "4dbd573f2ff7120642b1e0033d53b40a7d369423f1e37de342cd249172e20a46"
+    },
+    "mint": {
+      "file": "mint.svg",
+      "format": "svg",
+      "sha256": "bc377d26b84c511a9d562015908d459d88cc44e87166ceaca5e4277219d752f0"
+    }
+  }
+}

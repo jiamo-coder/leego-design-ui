@@ -13,7 +13,7 @@ import java.security.MessageDigest
 /** Call on a worker thread. This repository downloads image data only, never remote executable code. */
 class AndroidIconRepository(context: Context) {
     private val root = File(context.filesDir, "leego-icons-v1").apply { mkdirs() }
-    private val origin = "https://smalltypeui.qiaokiai.com"
+    private val origin = "https://igoodthings.qiaokiai.com"
     private val base = "/skills/leego-design-ui/site/icon-api/v1"
     data class Snapshot(val catalog: JSONObject, val fromCache: Boolean)
     private fun sha(bytes: ByteArray) = MessageDigest.getInstance("SHA-256").digest(bytes).joinToString("") { "%02x".format(it) }
@@ -40,12 +40,12 @@ class AndroidIconRepository(context: Context) {
         try { output.write(bytes); atomic.finishWrite(output) } catch (e: Exception) { atomic.failWrite(output); throw e }
     }
     fun snapshot(pinnedVersion: String? = null): Snapshot {
-        worker(); require(pinnedVersion == null || pinnedVersion.matches(Regex("\\d+\\.\\d+\\.\\d+")))
+        worker(); require(pinnedVersion == null || pinnedVersion.matches(Regex("\\d+\\.\\d+\\.\\d+(?:-preview)?")))
         val cache = AtomicFile(File(root, "catalog-${pinnedVersion ?: "stable"}.json"))
         try {
             val pointer = if (pinnedVersion == null) JSONObject(String(download("$base/channels/stable.json"), Charsets.UTF_8)) else null
             val version = pinnedVersion ?: pointer!!.getString("version")
-            require(version.matches(Regex("\\d+\\.\\d+\\.\\d+")))
+            require(version.matches(Regex("\\d+\\.\\d+\\.\\d+(?:-preview)?")))
             val path = "$base/releases/$version.json"
             if (pointer != null) require(pointer.getInt("schemaVersion") == 1 && pointer.getString("catalog") == path)
             val bytes = download(path)
@@ -73,7 +73,12 @@ class AndroidIconRepository(context: Context) {
         val entry = (0 until entries.length()).map { entries.getJSONObject(it) }.firstOrNull { it.getString("id") == id }
             ?: error("Unknown icon: $id")
         require(entry.getString("rights") == "project-reuse") { "Reference-only asset" }
-        val selected = variant ?: entry.getString("defaultVariant")
+        val variants = entry.getJSONObject("variants")
+        val selected = variant ?: when {
+            variants.has("smallWebp") -> "smallWebp"
+            variants.has("browse") -> "browse"
+            else -> entry.getString("defaultVariant")
+        }
         require(selected != "animated") { "SMIL is not an Android animation; use static or a reviewed native implementation" }
         val asset = entry.getJSONObject("variants").getJSONObject(selected)
         val hash = asset.getString("sha256"); val format = asset.getString("format")

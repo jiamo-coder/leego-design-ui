@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2.29.2-preview",
+  "version": "2.32.0",
   "base": "/skills/leego-design-ui/site/icon-api/v1",
   "updatePolicy": "snapshot-on-session-start",
   "categories": [
@@ -12,6 +12,11 @@
     {
       "id": "products",
       "label": "小字辈产品",
+      "group": "身份与品牌"
+    },
+    {
+      "id": "knowledge-books",
+      "label": "知识库",
       "group": "身份与品牌"
     },
     {
@@ -123,6 +128,21 @@
       "id": "production-mode",
       "label": "生产方式",
       "group": "通用界面图标"
+    },
+    {
+      "id": "zhishi",
+      "label": "知时 · 意象与控件",
+      "group": "产品界面"
+    },
+    {
+      "id": "builtin-bots",
+      "label": "内置 Bot",
+      "group": "身份与品牌"
+    },
+    {
+      "id": "illustrations",
+      "label": "业务插图",
+      "group": "身份与品牌"
     }
   ],
   "entries": [
@@ -408,6 +428,12 @@
           "sha256": "e4923ee36a68dc67d070c521b1c3e6683d3b2c489a098321a12d77531ee9e257",
           "format": "png",
           "bytes": 34272
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/d85ff899f8d453aa72e1dee57c0052d388dd2a9f0522a23c9d486f578f8e4074.webp",
+          "sha256": "d85ff899f8d453aa72e1dee57c0052d388dd2a9f0522a23c9d486f578f8e4074",
+          "format": "webp",
+          "bytes": 3860
         }
       }
     },
@@ -459,6 +485,12 @@
           "sha256": "7e2d60e439eda4f4113f452df1b16f7dd1d9fdd561d82d41d65811e0efd8807d",
           "format": "png",
           "bytes": 50978
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/c7c579be3d47f02b5ae9339d076b80d64908fb3731c4316b555e41c213a35ec1.webp",
+          "sha256": "c7c579be3d47f02b5ae9339d076b80d64908fb3731c4316b555e41c213a35ec1",
+          "format": "webp",
+          "bytes": 4338
         }
       }
     },
@@ -510,6 +542,12 @@
           "sha256": "19b8bcefb8c7891fe53b9135d253a7e1dcbf146baeb88e71e90ff58ec187a82e",
           "format": "png",
           "bytes": 55839
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/b6233816463de15e06ebb40f81c4106aaf531d60981d875bb2d2675b2226d25f.webp",
+          "sha256": "b6233816463de15e06ebb40f81c4106aaf531d60981d875bb2d2675b2226d25f",
+          "format": "webp",
+          "bytes": 4836
         }
       }
     },
@@ -561,6 +599,12 @@
           "sha256": "18cdd5a973315cb9194fa0de45d5148eab6e4385699736ce5214d6ddd9de536e",
           "format": "png",
           "bytes": 45108
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/cd2d0707f592959601ebb42063b9bf8307885fa7dde07a8cb1fc5888ec385dde.webp",
+          "sha256": "cd2d0707f592959601ebb42063b9bf8307885fa7dde07a8cb1fc5888ec385dde",
+          "format": "webp",
+          "bytes": 3814
         }
       }
     },
@@ -612,6 +656,12 @@
           "sha256": "6120e0d1a8667bd223f088dcfeeb7e71113bb916093845f8452f542419491318",
           "format": "png",
           "bytes": 35722
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/571cfd033ad0c575a9898938b4b910d5bd777d47033042ae85df40cca60a0596.webp",
+          "sha256": "571cfd033ad0c575a9898938b4b910d5bd777d47033042ae85df40cca60a0596",
+          "format": "webp",
+          "bytes": 3600
         }
       }
     },
@@ -663,6 +713,12 @@
           "sha256": "2f2737e5a57454b621984cbb1da7c0fbfbee6cd85ca6ff25ea87290020680ff9",
           "format": "png",
           "bytes": 35975
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/fcf6618aa24c319ad98f9218895e94eff417c2ea943429214faa674a05b04a65.webp",
+          "sha256": "fcf6618aa24c319ad98f9218895e94eff417c2ea943429214faa674a05b04a65",
+          "format": "webp",
+          "bytes": 4268
         }
       }
     },
@@ -714,6 +770,12 @@
           "sha256": "67559f65ba7525d9e1e9bf6e97b5a36f58d827ab2240a57752b68b2f7d3a128b",
           "format": "png",
           "bytes": 49345
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/19c9c38f2364616603da067c6094878d03876f576ae97d5df90db36e4baa78e7.webp",
+          "sha256": "19c9c38f2364616603da067c6094878d03876f576ae97d5df90db36e4baa78e7",
+          "format": "webp",
+          "bytes": 4310
         }
       }
     },
@@ -765,6 +827,12 @@
           "sha256": "213f426b8d7ab038c4bc8da3b7acf628e929f4ed1c8a9378daaf778c09eabfa9",
           "format": "png",
           "bytes": 42193
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/fb3d1c699427b711748e548b5d0efebe45d4871e01f5d7b83987713490d03cab.webp",
+          "sha256": "fb3d1c699427b711748e548b5d0efebe45d4871e01f5d7b83987713490d03cab",
+          "format": "webp",
+          "bytes": 4154
         }
       }
     },
@@ -816,6 +884,12 @@
           "sha256": "989549a2ea9978b669ddfd139370240c57b39bbdc7bbabf6d9d4e0a54a0bbaaa",
           "format": "png",
           "bytes": 44643
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/5ac57a464342161dca6e5758e44ad40300b416ecff4d4a708206f3343df39ab5.webp",
+          "sha256": "5ac57a464342161dca6e5758e44ad40300b416ecff4d4a708206f3343df39ab5",
+          "format": "webp",
+          "bytes": 4680
         }
       }
     },
@@ -867,6 +941,12 @@
           "sha256": "879a274a65bb3e1627dca830b04e4237a0478be64873418f52be069b295c780d",
           "format": "png",
           "bytes": 37775
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/509459cbd58b5695ae3056a8edccf76165872708d66093ea57bb19ef795d943c.webp",
+          "sha256": "509459cbd58b5695ae3056a8edccf76165872708d66093ea57bb19ef795d943c",
+          "format": "webp",
+          "bytes": 5236
         }
       }
     },
@@ -918,6 +998,12 @@
           "sha256": "11766596fe7419c71a88f9d97e13b526817427d02a8551edf44a399c6e8e8a0d",
           "format": "png",
           "bytes": 45281
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/bff469ef50ec2e05afbf5749f8cf348f3c87f29ece45f067807eb344f2434f1f.webp",
+          "sha256": "bff469ef50ec2e05afbf5749f8cf348f3c87f29ece45f067807eb344f2434f1f",
+          "format": "webp",
+          "bytes": 4498
         }
       }
     },
@@ -969,6 +1055,12 @@
           "sha256": "008b9d75c5f994f6761b2fff5ee2ff3c35056691c907dbf05b2827f4c8f071e5",
           "format": "png",
           "bytes": 38544
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/4c7c151610ea0436961a8071043e44fef89753f460134ec639145813b7cc3249.webp",
+          "sha256": "4c7c151610ea0436961a8071043e44fef89753f460134ec639145813b7cc3249",
+          "format": "webp",
+          "bytes": 3838
         }
       }
     },
@@ -1020,6 +1112,12 @@
           "sha256": "93ebd504eb4d9f966a32b878989c6cb99078e15331fae427f0bfb6ce7c8bcffa",
           "format": "png",
           "bytes": 42096
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/c280b500ba09aa49aeac3613278d02c8981e6ccc25e1670509ff286fd3aaf017.webp",
+          "sha256": "c280b500ba09aa49aeac3613278d02c8981e6ccc25e1670509ff286fd3aaf017",
+          "format": "webp",
+          "bytes": 4730
         }
       }
     },
@@ -1071,6 +1169,12 @@
           "sha256": "9246bc0d369223181f8bdc557415b1307bd9a16f1d3e4080722749cd7f307fb8",
           "format": "png",
           "bytes": 42912
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/188f45774bbca564ee60d9fae66bd5dbc6c625bfeb71c6da250ce2d11ac71bba.webp",
+          "sha256": "188f45774bbca564ee60d9fae66bd5dbc6c625bfeb71c6da250ce2d11ac71bba",
+          "format": "webp",
+          "bytes": 3794
         }
       }
     },
@@ -1117,6 +1221,12 @@
           "sha256": "2599aef75d5839ce158b4f8b01bd68c5bcae85ff8ac24c5aedca2e915dead816",
           "format": "png",
           "bytes": 13172
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/b25929078f271539a51c1809357b55d51a17a0f4d9c8ba7180ba077918d65cf8.webp",
+          "sha256": "b25929078f271539a51c1809357b55d51a17a0f4d9c8ba7180ba077918d65cf8",
+          "format": "webp",
+          "bytes": 3264
         }
       }
     },
@@ -1495,6 +1605,12 @@
           "sha256": "89078791157b89025d53f15c5260e62fa60989aaaa7ff1e5bf765b7f5ad056c8",
           "format": "png",
           "bytes": 13410
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/b0936832b3547cccea00624ff494052fe3f65b4402627ec0708bbd007e44e8cc.webp",
+          "sha256": "b0936832b3547cccea00624ff494052fe3f65b4402627ec0708bbd007e44e8cc",
+          "format": "webp",
+          "bytes": 18742
         }
       },
       "layout": "wordmark",
@@ -1573,6 +1689,12 @@
           "sha256": "5a63cd68169359788bfa1474c48d6b9a5a7b99caa5f901c6500b9a04ae33dcc4",
           "format": "png",
           "bytes": 5246
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/1a0280de78515fff8a37f6f59b8ec79b4d9e3c25f68727573a686d6a3d1567fe.webp",
+          "sha256": "1a0280de78515fff8a37f6f59b8ec79b4d9e3c25f68727573a686d6a3d1567fe",
+          "format": "webp",
+          "bytes": 3684
         }
       }
     },
@@ -11625,6 +11747,12 @@
           "sha256": "85f504349689e44d42687ed817cb8d07e8fca9e8e1553f2fe5e8104cc701fa64",
           "format": "png",
           "bytes": 523495
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/d6d8c7be5db27022fb29d97fe832980faa38326e7eac69da4aef35f4a3ff65ed.webp",
+          "sha256": "d6d8c7be5db27022fb29d97fe832980faa38326e7eac69da4aef35f4a3ff65ed",
+          "format": "webp",
+          "bytes": 2918
         }
       },
       "sourceUrl": "https://www.kingdee.com/",
@@ -11682,6 +11810,12 @@
           "sha256": "cfd2b879c472a2674520492c84a0304c537a19964b8a2dcd3562c57de773268b",
           "format": "png",
           "bytes": 13812
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/d370354509fd8707d2036fb4a91f259bf9d3fb82cc58a16fdd1b05487b09f018.webp",
+          "sha256": "d370354509fd8707d2036fb4a91f259bf9d3fb82cc58a16fdd1b05487b09f018",
+          "format": "webp",
+          "bytes": 3652
         }
       },
       "sourceUrl": "https://www.feishu.cn/",
@@ -11737,6 +11871,12 @@
           "sha256": "49b41e8adae5547675ca04cded446a613225a821c29d8eec98e2477f06b93a55",
           "format": "png",
           "bytes": 33935
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/1d5a231dcc6fda42d7dedf880395aedb33521e3906224842b7be96be92a74e37.webp",
+          "sha256": "1d5a231dcc6fda42d7dedf880395aedb33521e3906224842b7be96be92a74e37",
+          "format": "webp",
+          "bytes": 5172
         }
       },
       "sourceUrl": "https://www.meituan.com/media",
@@ -11795,6 +11935,12 @@
           "sha256": "f7946450d3f5edb0732f1c7ff9b07c3e6492f7facbdeec858811219afb32ff8f",
           "format": "png",
           "bytes": 31876
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/07e69c94ef3e91da662bc6a9c9eb8a763ef7adb99c9efcc9b8d7ff805f0f69cf.webp",
+          "sha256": "07e69c94ef3e91da662bc6a9c9eb8a763ef7adb99c9efcc9b8d7ff805f0f69cf",
+          "format": "webp",
+          "bytes": 5062
         }
       },
       "sourceUrl": "https://shouyin.meituan.com/",
@@ -12543,6 +12689,12 @@
           "sha256": "463b162fa4c1c052ccce83760920f0b206244a57b1735d35581bbabf96601a48",
           "format": "png",
           "bytes": 13756
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/fd4ac5f1df66374c7feae21c1dad754485b84bf815ea4fbbe2d8563348512713.webp",
+          "sha256": "fd4ac5f1df66374c7feae21c1dad754485b84bf815ea4fbbe2d8563348512713",
+          "format": "webp",
+          "bytes": 4844
         }
       },
       "segment": "油脂与乳品",
@@ -12594,6 +12746,12 @@
           "sha256": "50055f92770fb5d0d8dcbaaa5ace177d6a73d349387f5216e89efe9555a3b65d",
           "format": "png",
           "bytes": 8202
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/c1c885b6b6f23af68135f18e31d169145a649ba29b035d80a70529d0e5aca591.webp",
+          "sha256": "c1c885b6b6f23af68135f18e31d169145a649ba29b035d80a70529d0e5aca591",
+          "format": "webp",
+          "bytes": 4552
         }
       },
       "segment": "风味与调味",
@@ -12695,6 +12853,12 @@
           "sha256": "6f5de9a21420e9cfbe6e4747227b914d31cc3c963b2c8fb14c4b82b53acffd5b",
           "format": "png",
           "bytes": 23081
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/b44bd30e9d9b4dee5cbc64ed7f1ffbb5e499d0479029c57e0da1bd7fcc19dec4.webp",
+          "sha256": "b44bd30e9d9b4dee5cbc64ed7f1ffbb5e499d0479029c57e0da1bd7fcc19dec4",
+          "format": "webp",
+          "bytes": 5258
         }
       },
       "segment": "风味与调味",
@@ -12747,6 +12911,12 @@
           "sha256": "e2e728ba1178288f8fbeb5b3f583d9719fbfac5bed90539ac61b89bc76d34b81",
           "format": "png",
           "bytes": 18858
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/04982382d2c2ff6064137bb0671c1910cbd2eff914d288fd652f8e9e9e9677bd.webp",
+          "sha256": "04982382d2c2ff6064137bb0671c1910cbd2eff914d288fd652f8e9e9e9677bd",
+          "format": "webp",
+          "bytes": 7780
         }
       },
       "segment": "油脂与乳品",
@@ -12799,6 +12969,12 @@
           "sha256": "778874a9a5825fbac48201e382da889aebe3a3cdd544cd8a5caf4cf026d31fc7",
           "format": "png",
           "bytes": 9904
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/c1524c55d3c74c0805133be81e3a0d75f42721237718b932519722ab89de765e.webp",
+          "sha256": "c1524c55d3c74c0805133be81e3a0d75f42721237718b932519722ab89de765e",
+          "format": "webp",
+          "bytes": 4872
         }
       },
       "segment": "巧克力与糖",
@@ -12852,6 +13028,12 @@
           "sha256": "784cb2d91a903d63b3f78e61619785ffb6d948029f9c6c20e3631b401a430eb2",
           "format": "png",
           "bytes": 6060
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/a7e92635394b5d0b69c7266ef2e99b84e8c796a8083a17e809361a5976b12c47.webp",
+          "sha256": "a7e92635394b5d0b69c7266ef2e99b84e8c796a8083a17e809361a5976b12c47",
+          "format": "webp",
+          "bytes": 5074
         }
       },
       "segment": "肉类与罐藏",
@@ -12905,6 +13087,12 @@
           "sha256": "bc8fe6d77dae0fa534b9290bdfd23c5218995c31ba48d4cd7f791feb2154cda1",
           "format": "png",
           "bytes": 6135
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/0816f5f1c80ec0e4ee9550e4a15466966e07761588edbef2e153a8790176bcbd.webp",
+          "sha256": "0816f5f1c80ec0e4ee9550e4a15466966e07761588edbef2e153a8790176bcbd",
+          "format": "webp",
+          "bytes": 3606
         }
       },
       "segment": "风味与调味",
@@ -12957,6 +13145,12 @@
           "sha256": "e3d96d40b1757f6bc567520c4ae7103a6bf9418da33a8ac293cdd79b5ac84400",
           "format": "png",
           "bytes": 22609
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/04c57f2246a3922ab40e0875dd9106010f0c14a31f62f561e7985ff1878409b4.webp",
+          "sha256": "04c57f2246a3922ab40e0875dd9106010f0c14a31f62f561e7985ff1878409b4",
+          "format": "webp",
+          "bytes": 5984
         }
       },
       "segment": "风味与调味",
@@ -13011,6 +13205,12 @@
           "sha256": "e638c2b72ec8c2c446324f62ece53c247dc88da0ff12e56248ff0085e217f009",
           "format": "png",
           "bytes": 11052
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/8bb1b7e7dda7f1e0fbced99d544c79603ba211bbe8a2cd6e3e42bc52878350a9.webp",
+          "sha256": "8bb1b7e7dda7f1e0fbced99d544c79603ba211bbe8a2cd6e3e42bc52878350a9",
+          "format": "webp",
+          "bytes": 4814
         }
       },
       "segment": "饮品与果蔬",
@@ -13189,6 +13389,12 @@
           "sha256": "80261917f18425df04c05383f416e06e83298b238a196266cb88071d2d394366",
           "format": "png",
           "bytes": 17318
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/c0ec6772f07dc39c172501be4d16fe807c9bbf4e0df08a857abca9e10b424812.webp",
+          "sha256": "c0ec6772f07dc39c172501be4d16fe807c9bbf4e0df08a857abca9e10b424812",
+          "format": "webp",
+          "bytes": 5042
         }
       },
       "segment": "巧克力与糖",
@@ -13242,6 +13448,12 @@
           "sha256": "f410fc28a2ba30893f77ff4e72a4d8f07d8676c0e0374b5b2f8c3105af11fe47",
           "format": "png",
           "bytes": 18753
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/6939b1f65f72852f74f2f5557537a6359879f3b4a9c50a702b45f9e3e8b920ce.webp",
+          "sha256": "6939b1f65f72852f74f2f5557537a6359879f3b4a9c50a702b45f9e3e8b920ce",
+          "format": "webp",
+          "bytes": 4334
         }
       },
       "segment": "巧克力与糖",
@@ -13295,6 +13507,12 @@
           "sha256": "2e652f8aca6e1b2da9d7da8eb51c7aadb0411ca5b120adc1ab140a0f856a369e",
           "format": "png",
           "bytes": 16997
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/cab1dc8b0c15c3b6fd8b3c97e7204412239a389daec71b3d401f62d199b83f17.webp",
+          "sha256": "cab1dc8b0c15c3b6fd8b3c97e7204412239a389daec71b3d401f62d199b83f17",
+          "format": "webp",
+          "bytes": 5276
         }
       },
       "segment": "巧克力与糖",
@@ -13349,6 +13567,12 @@
           "sha256": "08b4c7b28b588e1e151ed42d3f30ecd4ee29a71a6b48905771bb35757c477b81",
           "format": "png",
           "bytes": 11573
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/d5e5500e7c163515bc142190f5a23213372f0778c1be804a12ef2c135153c0fe.webp",
+          "sha256": "d5e5500e7c163515bc142190f5a23213372f0778c1be804a12ef2c135153c0fe",
+          "format": "webp",
+          "bytes": 5786
         }
       },
       "segment": "油脂与乳品",
@@ -13403,6 +13627,12 @@
           "sha256": "f613e6ea0d82f2ad14ad0deb9bd871c756b14f0ed90450a29ee337bafbb078e5",
           "format": "png",
           "bytes": 21941
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/9a8fcbf879203e454fb2b18fd43855c93cc8d797a5d1ef3f3d97436d494d7563.webp",
+          "sha256": "9a8fcbf879203e454fb2b18fd43855c93cc8d797a5d1ef3f3d97436d494d7563",
+          "format": "webp",
+          "bytes": 5020
         }
       },
       "segment": "饮品与果蔬",
@@ -13456,6 +13686,12 @@
           "sha256": "6035e7ee09bd86a7fdd044322234f6dd52ca9addeb9f6eee2c3983e7f150539f",
           "format": "png",
           "bytes": 8617
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/b2ac19c8d8e3fb4015f368a5749c01d9b27ac4071b3a04186b9c0a4bc6dd9215.webp",
+          "sha256": "b2ac19c8d8e3fb4015f368a5749c01d9b27ac4071b3a04186b9c0a4bc6dd9215",
+          "format": "webp",
+          "bytes": 4802
         }
       },
       "segment": "饮品与果蔬",
@@ -13557,6 +13793,12 @@
           "sha256": "547c6eb3545f571c53a9fc9c87a47af90d13105381e74d8c470415e6411c1d6b",
           "format": "png",
           "bytes": 19482
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/fc0a8edcb8a896b343027dd9d026d3c15a49be588cb9f86e115313b410b7bf9d.webp",
+          "sha256": "fc0a8edcb8a896b343027dd9d026d3c15a49be588cb9f86e115313b410b7bf9d",
+          "format": "webp",
+          "bytes": 6014
         }
       },
       "segment": "油脂与乳品",
@@ -13688,6 +13930,12 @@
           "sha256": "52930c6ccae00ee3f208d8b4df3740f8cf41cf29a9eed1c3c24b9884aa0fac57",
           "format": "png",
           "bytes": 22048
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/c8942680cf6afa1a1144ba2aa071ebcbf61df1aeffff994cb7d449ce710f80ac.webp",
+          "sha256": "c8942680cf6afa1a1144ba2aa071ebcbf61df1aeffff994cb7d449ce710f80ac",
+          "format": "webp",
+          "bytes": 7612
         }
       },
       "segment": "油脂与乳品",
@@ -13817,6 +14065,12 @@
           "sha256": "fa8d5c69f4f17ac3bf1fa6194e493e68001a6607d130caaa6f05060abb5b4354",
           "format": "png",
           "bytes": 12105
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/031cc5fd77ea08122726f09fa5860c1d66e6a880a2cff8dc396071936eb93302.webp",
+          "sha256": "031cc5fd77ea08122726f09fa5860c1d66e6a880a2cff8dc396071936eb93302",
+          "format": "webp",
+          "bytes": 5318
         }
       },
       "segment": "巧克力与糖",
@@ -13893,6 +14147,12 @@
           "sha256": "a57c264b7ae791b131b87006556c0d461f6c5c99cf2ba47c6f390afa167bace3",
           "format": "png",
           "bytes": 11315
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/aecc8e150c41e53e9b9b8d5ff10d5fbcdad573bb2f7e6e11016b167aee1d44b6.webp",
+          "sha256": "aecc8e150c41e53e9b9b8d5ff10d5fbcdad573bb2f7e6e11016b167aee1d44b6",
+          "format": "webp",
+          "bytes": 5762
         }
       },
       "segment": "粮粉与烘焙",
@@ -13996,6 +14256,12 @@
           "sha256": "2b133e1c4879c85ddd73b6afccd8cd28029be046537748d8936cd7569a36539e",
           "format": "png",
           "bytes": 47096
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/590e47945ebca950dd06963c71978dd567fb15400674a1232e335c2485494b95.webp",
+          "sha256": "590e47945ebca950dd06963c71978dd567fb15400674a1232e335c2485494b95",
+          "format": "webp",
+          "bytes": 6598
         }
       },
       "segment": "肉类与罐藏",
@@ -14050,6 +14316,12 @@
           "sha256": "ff3580d8af1a15fd57fa54331c6cb8f949664c0975c9e0d3bb80c54d0ff51ae6",
           "format": "png",
           "bytes": 50766
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/975ed1b0125ffc714a3f2ac407b67c7d18c8cbf2a7faa7d3c3573b70f2b13eac.webp",
+          "sha256": "975ed1b0125ffc714a3f2ac407b67c7d18c8cbf2a7faa7d3c3573b70f2b13eac",
+          "format": "webp",
+          "bytes": 5472
         }
       },
       "segment": "粮粉与烘焙",
@@ -14152,6 +14424,12 @@
           "sha256": "bce81392768802357d7bd7428c765ff6a12a15441123f79e2b9388c89f1a198c",
           "format": "png",
           "bytes": 14192
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/4f128dc966eb9d4c87ec83e0090046da27becebb6fedb910483f1ce15dca21a1.webp",
+          "sha256": "4f128dc966eb9d4c87ec83e0090046da27becebb6fedb910483f1ce15dca21a1",
+          "format": "webp",
+          "bytes": 5336
         }
       },
       "segment": "油脂与乳品",
@@ -14229,6 +14507,12 @@
           "sha256": "5ad3c62f118fe78ffdbf6e6f012ce03c087649c5db7749e57977a7cb4b3bee87",
           "format": "png",
           "bytes": 11371
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/9db7fd09f52899e80fdd248373d7eece5447108d14bbfec744988beb56db41c7.webp",
+          "sha256": "9db7fd09f52899e80fdd248373d7eece5447108d14bbfec744988beb56db41c7",
+          "format": "webp",
+          "bytes": 4874
         }
       },
       "segment": "油脂与乳品",
@@ -14283,6 +14567,12 @@
           "sha256": "279d410f6455fcaaa03d2d9e2781a9a8aa46675ae00bcc8c4929675744fff703",
           "format": "png",
           "bytes": 8649
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/500532fafac706d45fca1a84210771eb9a6957df60f8bbf97b2c4cc3b6a1407f.webp",
+          "sha256": "500532fafac706d45fca1a84210771eb9a6957df60f8bbf97b2c4cc3b6a1407f",
+          "format": "webp",
+          "bytes": 4720
         }
       },
       "segment": "风味与调味",
@@ -14361,6 +14651,12 @@
           "sha256": "30a728f15a64d5ad1385d995377393fb4eea2eb0af28301c8517dc0a6e5049c9",
           "format": "png",
           "bytes": 23071
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/6c1ef2e880109a5d908515f50f4a05c1d44d3c430cb7d17978dc324aecbd708e.webp",
+          "sha256": "6c1ef2e880109a5d908515f50f4a05c1d44d3c430cb7d17978dc324aecbd708e",
+          "format": "webp",
+          "bytes": 5720
         }
       },
       "segment": "烘焙器具",
@@ -14414,6 +14710,12 @@
           "sha256": "db65ca2b000bb4d08417e9b6d9266ded33d48f38ac5eed5457366e780e92cff5",
           "format": "png",
           "bytes": 14890
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/673c8551932b6148d5edd52dcc3851409db59d11a9526f443fb0075cd5286042.webp",
+          "sha256": "673c8551932b6148d5edd52dcc3851409db59d11a9526f443fb0075cd5286042",
+          "format": "webp",
+          "bytes": 4360
         }
       },
       "segment": "粮粉与烘焙",
@@ -14545,6 +14847,12 @@
           "sha256": "0b1b32b594e6407ee1dc0c660634968c8e7a644c681e089c8cbaad8ee9fff18c",
           "format": "png",
           "bytes": 18467
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/f8a0126f2578c76390d4b353d2e45a218d24e22f20d0f460b55bf9d4a6419a03.webp",
+          "sha256": "f8a0126f2578c76390d4b353d2e45a218d24e22f20d0f460b55bf9d4a6419a03",
+          "format": "webp",
+          "bytes": 7236
         }
       },
       "segment": "粮粉与烘焙",
@@ -14646,6 +14954,12 @@
           "sha256": "65775bbca02ea30abf3bced7e6e7512a63f85ee971b27e98b4a8bd3ef1c81de5",
           "format": "png",
           "bytes": 6932
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/e4e5be73a2ab594d4a8926dcc53f7ae1069e7d4222656899e4fbcee579f196c6.webp",
+          "sha256": "e4e5be73a2ab594d4a8926dcc53f7ae1069e7d4222656899e4fbcee579f196c6",
+          "format": "webp",
+          "bytes": 3910
         }
       },
       "segment": "粮粉与烘焙",
@@ -14701,6 +15015,12 @@
           "sha256": "6d392a5f742b21083657f72bf4bc85405977c00681a31203445e65a80fb46796",
           "format": "png",
           "bytes": 13169
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/09afc750ed069703d5a7f4ae790224f6dad6ab2d905573b9a8f0bf3592d99545.webp",
+          "sha256": "09afc750ed069703d5a7f4ae790224f6dad6ab2d905573b9a8f0bf3592d99545",
+          "format": "webp",
+          "bytes": 4258
         }
       },
       "segment": "粮粉与烘焙",
@@ -14778,6 +15098,12 @@
           "sha256": "e16822d5ea74c722ec2258c56fbdb6a516f28fe2b4db16b9ed7056ee86df5e20",
           "format": "png",
           "bytes": 26469
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/1b282ec60e8fbdb944c7e789624daaa19b8e75bfdfe9bef88373ef811e5f211c.webp",
+          "sha256": "1b282ec60e8fbdb944c7e789624daaa19b8e75bfdfe9bef88373ef811e5f211c",
+          "format": "webp",
+          "bytes": 5612
         }
       },
       "segment": "风味与调味",
@@ -14905,6 +15231,12 @@
           "sha256": "2fcedb847ade2f1861da60a1410520668f6f7357fa7510096ff926638b85aac3",
           "format": "png",
           "bytes": 9858
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/e7b7d62395846b9d1ff6e2f9c25fa35f0aea68773c35077b087dc75a8d2c10f8.webp",
+          "sha256": "e7b7d62395846b9d1ff6e2f9c25fa35f0aea68773c35077b087dc75a8d2c10f8",
+          "format": "webp",
+          "bytes": 4888
         }
       },
       "segment": "粮粉与烘焙",
@@ -14957,6 +15289,12 @@
           "sha256": "ce78e5b1f88674ceadac3b926c7fd0a9386001f96784beb37f7766e8f34f17a4",
           "format": "png",
           "bytes": 9072
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/4ed945eb1687fdafd080a82548a864cacc45ef7a8b74bc8669920812150b0ae0.webp",
+          "sha256": "4ed945eb1687fdafd080a82548a864cacc45ef7a8b74bc8669920812150b0ae0",
+          "format": "webp",
+          "bytes": 5548
         }
       },
       "segment": "饮品与果蔬",
@@ -15010,6 +15348,12 @@
           "sha256": "cdede9c06b3ba4aec7ca63d488917b87985e8bcb021ef53ee770574fee967810",
           "format": "png",
           "bytes": 9974
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/9add31b60f9bda52b351541851a152fed807dcddc92428df5ca6014d9cedfcd8.webp",
+          "sha256": "9add31b60f9bda52b351541851a152fed807dcddc92428df5ca6014d9cedfcd8",
+          "format": "webp",
+          "bytes": 4890
         }
       },
       "segment": "饮品与果蔬",
@@ -15114,6 +15458,12 @@
           "sha256": "ea497e85b92691e1e4c8cfab666b48c48dba3b24de01d6bd914642957305cf57",
           "format": "png",
           "bytes": 19468
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/43bb84983bf4b0948b7257fdedd847783820d2fd53ab4a360b91f0202e7de7db.webp",
+          "sha256": "43bb84983bf4b0948b7257fdedd847783820d2fd53ab4a360b91f0202e7de7db",
+          "format": "webp",
+          "bytes": 5650
         }
       },
       "segment": "风味与调味",
@@ -15191,6 +15541,12 @@
           "sha256": "f16c75ac35eea1804056da155b09d496dc50cd59d76e3195c8c17b5bcb8ad6ab",
           "format": "png",
           "bytes": 8852
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/903a1747e582b4b66b0de5148f06bb1455bc98da501e595a162e4c9d823f6877.webp",
+          "sha256": "903a1747e582b4b66b0de5148f06bb1455bc98da501e595a162e4c9d823f6877",
+          "format": "webp",
+          "bytes": 4120
         }
       },
       "segment": "风味与调味",
@@ -15295,6 +15651,12 @@
           "sha256": "a23b3b217e8c3ab786a0979edb5008eee5cc83323f7586703f104536bac6ad14",
           "format": "png",
           "bytes": 16975
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/692adfab6c5d3a7e842c2cffb5f0d582207b57fe0334edda577a2c2ec7cba329.webp",
+          "sha256": "692adfab6c5d3a7e842c2cffb5f0d582207b57fe0334edda577a2c2ec7cba329",
+          "format": "webp",
+          "bytes": 6412
         }
       },
       "segment": "油脂与乳品",
@@ -15347,6 +15709,12 @@
           "sha256": "3916e8bbfc1d140b4072d1d9aadd89193c457816b6c1bf6d2d443f2107b39dad",
           "format": "png",
           "bytes": 16508
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/befc851ae88f0d639796057fc2c7ef838b5d56a86a541dbe3eb41368de525bfc.webp",
+          "sha256": "befc851ae88f0d639796057fc2c7ef838b5d56a86a541dbe3eb41368de525bfc",
+          "format": "webp",
+          "bytes": 6112
         }
       },
       "segment": "风味与调味",
@@ -15597,6 +15965,12 @@
           "sha256": "8ba099af0bb3cdace5d92c262ba35690b3c407aacefd7a9d54f210c603528b4e",
           "format": "png",
           "bytes": 29825
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/d89a21b2cd1dd10e4e18d2d44328f067e1f02dd714cabe5df1e5682b34d7b1da.webp",
+          "sha256": "d89a21b2cd1dd10e4e18d2d44328f067e1f02dd714cabe5df1e5682b34d7b1da",
+          "format": "webp",
+          "bytes": 6034
         }
       },
       "segment": "风味与调味",
@@ -15676,6 +16050,12 @@
           "sha256": "e41c6a115807d530395cfa1a7f763d4ff246c4dbcd49f2056d5a0f7dcafe47f8",
           "format": "png",
           "bytes": 7036
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/eeb3f8d54b1e22568a342fbdfab622d16628df16f1257fd83010905cec2dde70.webp",
+          "sha256": "eeb3f8d54b1e22568a342fbdfab622d16628df16f1257fd83010905cec2dde70",
+          "format": "webp",
+          "bytes": 3890
         }
       },
       "segment": "饮品与果蔬",
@@ -15878,6 +16258,12 @@
           "sha256": "05efebc5d7ffe481b6d352aad900e889795c42db24e097822cb2df482769f021",
           "format": "png",
           "bytes": 28373
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/202b7117e248cf5cb2b8707d9f7d50f703c7fae7d80e4fa3ce7962f2e1e14ed0.webp",
+          "sha256": "202b7117e248cf5cb2b8707d9f7d50f703c7fae7d80e4fa3ce7962f2e1e14ed0",
+          "format": "webp",
+          "bytes": 6190
         }
       },
       "segment": "风味与调味",
@@ -15970,6 +16356,2111 @@
         "independentlyReviewed": false
       },
       "sourceSha256": "d8784f204a13669c686d0ffad07ca0d1ff9d407f43e6c99b1e4a99a43d307863"
+    },
+    {
+      "id": "zhishi.liuli.wood",
+      "label": "木",
+      "category": "zhishi",
+      "aliases": [],
+      "source": "知时 · 2026-11 设计稿",
+      "rights": "project-reuse",
+      "defaultVariant": "color",
+      "variants": {
+        "color": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/50607d06900e9682d06adee9c2aec9c1c4cb1af5b2adc98a715479d3c472dd88.webp",
+          "sha256": "50607d06900e9682d06adee9c2aec9c1c4cb1af5b2adc98a715479d3c472dd88",
+          "format": "webp",
+          "bytes": 22224
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/bbfea89027b31530d2e836c3df65d61d6326e66846046c6d48b2935cb9c8a6fc.webp",
+          "sha256": "bbfea89027b31530d2e836c3df65d61d6326e66846046c6d48b2935cb9c8a6fc",
+          "format": "webp",
+          "bytes": 11490
+        }
+      }
+    },
+    {
+      "id": "zhishi.liuli.fire",
+      "label": "火",
+      "category": "zhishi",
+      "aliases": [],
+      "source": "知时 · 2026-11 设计稿",
+      "rights": "project-reuse",
+      "defaultVariant": "color",
+      "variants": {
+        "color": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/b36ebcedc3006a3ed480a2016d9607e6533a9a1552ff71645e136683299312f6.webp",
+          "sha256": "b36ebcedc3006a3ed480a2016d9607e6533a9a1552ff71645e136683299312f6",
+          "format": "webp",
+          "bytes": 29326
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/9ae6d1bb147b6a5b05ea498699c9a759bfebfe0d6e1a4aab4b48ed00a81173b9.webp",
+          "sha256": "9ae6d1bb147b6a5b05ea498699c9a759bfebfe0d6e1a4aab4b48ed00a81173b9",
+          "format": "webp",
+          "bytes": 14826
+        }
+      }
+    },
+    {
+      "id": "zhishi.liuli.earth",
+      "label": "土",
+      "category": "zhishi",
+      "aliases": [],
+      "source": "知时 · 2026-11 设计稿",
+      "rights": "project-reuse",
+      "defaultVariant": "color",
+      "variants": {
+        "color": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/d77ec50420cb8e8bc5f4bd057de9ad7e43ca6634b9dc701c20d88cc939c74f20.webp",
+          "sha256": "d77ec50420cb8e8bc5f4bd057de9ad7e43ca6634b9dc701c20d88cc939c74f20",
+          "format": "webp",
+          "bytes": 27472
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/f7f95acde88959c80a2f60dde20f09b1f927b5f29a23149c3818afb893d834ab.webp",
+          "sha256": "f7f95acde88959c80a2f60dde20f09b1f927b5f29a23149c3818afb893d834ab",
+          "format": "webp",
+          "bytes": 14198
+        }
+      }
+    },
+    {
+      "id": "zhishi.liuli.metal",
+      "label": "金",
+      "category": "zhishi",
+      "aliases": [],
+      "source": "知时 · 2026-11 设计稿",
+      "rights": "project-reuse",
+      "defaultVariant": "color",
+      "variants": {
+        "color": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/2e63211e192cba550f15d725ed863f67589105ffa1e98c46d7b71f5a92fa0070.webp",
+          "sha256": "2e63211e192cba550f15d725ed863f67589105ffa1e98c46d7b71f5a92fa0070",
+          "format": "webp",
+          "bytes": 24956
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/ca28d40439da0b08da04484496e6da4a73a32d5714e7061489d0b83b83315df7.webp",
+          "sha256": "ca28d40439da0b08da04484496e6da4a73a32d5714e7061489d0b83b83315df7",
+          "format": "webp",
+          "bytes": 12710
+        }
+      }
+    },
+    {
+      "id": "zhishi.liuli.water",
+      "label": "水",
+      "category": "zhishi",
+      "aliases": [],
+      "source": "知时 · 2026-11 设计稿",
+      "rights": "project-reuse",
+      "defaultVariant": "color",
+      "variants": {
+        "color": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/8b8cba524bd5bb83e500f52d854c89d1013d0f18466661688077118875250147.webp",
+          "sha256": "8b8cba524bd5bb83e500f52d854c89d1013d0f18466661688077118875250147",
+          "format": "webp",
+          "bytes": 24976
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/e77eae9465df15677958821982f77be1f3007082674b4c0056896a3701a2f8fe.webp",
+          "sha256": "e77eae9465df15677958821982f77be1f3007082674b4c0056896a3701a2f8fe",
+          "format": "webp",
+          "bytes": 13036
+        }
+      }
+    },
+    {
+      "id": "zhishi.liuli.jia",
+      "label": "甲木",
+      "category": "zhishi",
+      "aliases": [],
+      "source": "知时 · 2026-11 设计稿",
+      "rights": "project-reuse",
+      "defaultVariant": "color",
+      "variants": {
+        "color": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/e6f8c9fcd832445094399b3f8ea97fc47c28963e8c15ae622295d80313a1092d.webp",
+          "sha256": "e6f8c9fcd832445094399b3f8ea97fc47c28963e8c15ae622295d80313a1092d",
+          "format": "webp",
+          "bytes": 32612
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/0cb6e8620ba216ad9759d248ef348dc86a2d9f230cba851895657b2d42953291.webp",
+          "sha256": "0cb6e8620ba216ad9759d248ef348dc86a2d9f230cba851895657b2d42953291",
+          "format": "webp",
+          "bytes": 16688
+        }
+      }
+    },
+    {
+      "id": "zhishi.liuli.yi",
+      "label": "乙木",
+      "category": "zhishi",
+      "aliases": [],
+      "source": "知时 · 2026-11 设计稿",
+      "rights": "project-reuse",
+      "defaultVariant": "color",
+      "variants": {
+        "color": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/d6740c16d65153d5bc3499b4f22ace8af193f46e30fc28079954fada7d607c4a.webp",
+          "sha256": "d6740c16d65153d5bc3499b4f22ace8af193f46e30fc28079954fada7d607c4a",
+          "format": "webp",
+          "bytes": 32632
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/8ce18f57d3830839394890a95af550aca28e4cfcdaf91e6306ecfd084b723a88.webp",
+          "sha256": "8ce18f57d3830839394890a95af550aca28e4cfcdaf91e6306ecfd084b723a88",
+          "format": "webp",
+          "bytes": 16726
+        }
+      }
+    },
+    {
+      "id": "zhishi.liuli.bing",
+      "label": "丙火",
+      "category": "zhishi",
+      "aliases": [],
+      "source": "知时 · 2026-11 设计稿",
+      "rights": "project-reuse",
+      "defaultVariant": "color",
+      "variants": {
+        "color": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/a0e3b1958991d2d95012080d4167c6e58dba7c95b77551de7dfb0a1768698389.webp",
+          "sha256": "a0e3b1958991d2d95012080d4167c6e58dba7c95b77551de7dfb0a1768698389",
+          "format": "webp",
+          "bytes": 26204
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/5143e0c5205da271213561881d0c2ceaf64e94bcd05038391a78b92eccf02fd4.webp",
+          "sha256": "5143e0c5205da271213561881d0c2ceaf64e94bcd05038391a78b92eccf02fd4",
+          "format": "webp",
+          "bytes": 13270
+        }
+      }
+    },
+    {
+      "id": "zhishi.liuli.ding",
+      "label": "丁火",
+      "category": "zhishi",
+      "aliases": [],
+      "source": "知时 · 2026-11 设计稿",
+      "rights": "project-reuse",
+      "defaultVariant": "color",
+      "variants": {
+        "color": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/ac9130c82ad79054e0d4edaed7a6c33833aed31e280d53cddf60822254808981.webp",
+          "sha256": "ac9130c82ad79054e0d4edaed7a6c33833aed31e280d53cddf60822254808981",
+          "format": "webp",
+          "bytes": 26264
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/480765675557a0653dfab91fa466dbae3db7cc42687142d39a4a8ac39f8d9405.webp",
+          "sha256": "480765675557a0653dfab91fa466dbae3db7cc42687142d39a4a8ac39f8d9405",
+          "format": "webp",
+          "bytes": 13388
+        }
+      }
+    },
+    {
+      "id": "zhishi.liuli.wu",
+      "label": "戊土",
+      "category": "zhishi",
+      "aliases": [],
+      "source": "知时 · 2026-11 设计稿",
+      "rights": "project-reuse",
+      "defaultVariant": "color",
+      "variants": {
+        "color": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/1541027728b61de25aa4427f14e481fe4d1c3f743597bdde6f78d77cd0b22b34.webp",
+          "sha256": "1541027728b61de25aa4427f14e481fe4d1c3f743597bdde6f78d77cd0b22b34",
+          "format": "webp",
+          "bytes": 27728
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/77cd1773c40b083e5ec3b006f2da568343d9b32f2db509a90d176f399e287bdb.webp",
+          "sha256": "77cd1773c40b083e5ec3b006f2da568343d9b32f2db509a90d176f399e287bdb",
+          "format": "webp",
+          "bytes": 13862
+        }
+      }
+    },
+    {
+      "id": "zhishi.liuli.ji",
+      "label": "己土",
+      "category": "zhishi",
+      "aliases": [],
+      "source": "知时 · 2026-11 设计稿",
+      "rights": "project-reuse",
+      "defaultVariant": "color",
+      "variants": {
+        "color": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/3840f384c3e69b518afec8670c4da624c338619df898c82cc0a1aca5e20309fb.webp",
+          "sha256": "3840f384c3e69b518afec8670c4da624c338619df898c82cc0a1aca5e20309fb",
+          "format": "webp",
+          "bytes": 31266
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/6daa64ecfc7bf48d91d5a1d5e0acb2133539b5cb22b739a9a6e8c9ef1f61ea19.webp",
+          "sha256": "6daa64ecfc7bf48d91d5a1d5e0acb2133539b5cb22b739a9a6e8c9ef1f61ea19",
+          "format": "webp",
+          "bytes": 15610
+        }
+      }
+    },
+    {
+      "id": "zhishi.liuli.geng",
+      "label": "庚金",
+      "category": "zhishi",
+      "aliases": [],
+      "source": "知时 · 2026-11 设计稿",
+      "rights": "project-reuse",
+      "defaultVariant": "color",
+      "variants": {
+        "color": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/308368bb81877a49907eb295201b720b97eb1bc402b119551eccd4dcc2d23219.webp",
+          "sha256": "308368bb81877a49907eb295201b720b97eb1bc402b119551eccd4dcc2d23219",
+          "format": "webp",
+          "bytes": 29794
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/17320cbaeb7b1654aae195220309ec6fd1b4cb25381ce74619b98b8438f54412.webp",
+          "sha256": "17320cbaeb7b1654aae195220309ec6fd1b4cb25381ce74619b98b8438f54412",
+          "format": "webp",
+          "bytes": 15056
+        }
+      }
+    },
+    {
+      "id": "zhishi.liuli.xin",
+      "label": "辛金",
+      "category": "zhishi",
+      "aliases": [],
+      "source": "知时 · 2026-11 设计稿",
+      "rights": "project-reuse",
+      "defaultVariant": "color",
+      "variants": {
+        "color": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/e4805d52da7d7e7ddc39a77afca783fa87592f445f2028c109d8d2d9c0587cae.webp",
+          "sha256": "e4805d52da7d7e7ddc39a77afca783fa87592f445f2028c109d8d2d9c0587cae",
+          "format": "webp",
+          "bytes": 27358
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/35b64af147212f0dc3dbd885ea8caf4794e80ace2352884948516f79d6a520b5.webp",
+          "sha256": "35b64af147212f0dc3dbd885ea8caf4794e80ace2352884948516f79d6a520b5",
+          "format": "webp",
+          "bytes": 13976
+        }
+      }
+    },
+    {
+      "id": "zhishi.liuli.ren",
+      "label": "壬水",
+      "category": "zhishi",
+      "aliases": [],
+      "source": "知时 · 2026-11 设计稿",
+      "rights": "project-reuse",
+      "defaultVariant": "color",
+      "variants": {
+        "color": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/6a4ea1a1380d2672d33176e40ef549bd3b0cb5dba4958ae639e22c55a4ca811a.webp",
+          "sha256": "6a4ea1a1380d2672d33176e40ef549bd3b0cb5dba4958ae639e22c55a4ca811a",
+          "format": "webp",
+          "bytes": 33906
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/691ac362422f1502204f3df2a11db7e6e79b3e3c5568abd085cfdb0a254e0241.webp",
+          "sha256": "691ac362422f1502204f3df2a11db7e6e79b3e3c5568abd085cfdb0a254e0241",
+          "format": "webp",
+          "bytes": 17016
+        }
+      }
+    },
+    {
+      "id": "zhishi.liuli.gui",
+      "label": "癸水",
+      "category": "zhishi",
+      "aliases": [],
+      "source": "知时 · 2026-11 设计稿",
+      "rights": "project-reuse",
+      "defaultVariant": "color",
+      "variants": {
+        "color": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/7a1e56cd56bfcc2a662438e240b0918379741ba70815b2a21c4b71ddc0410d55.webp",
+          "sha256": "7a1e56cd56bfcc2a662438e240b0918379741ba70815b2a21c4b71ddc0410d55",
+          "format": "webp",
+          "bytes": 27584
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/967798fdbaf09c90aee00bc91c2adae46cbeae38333de2205628c4017ee1bfaa.webp",
+          "sha256": "967798fdbaf09c90aee00bc91c2adae46cbeae38333de2205628c4017ee1bfaa",
+          "format": "webp",
+          "bytes": 13608
+        }
+      }
+    },
+    {
+      "id": "zhishi.liuli.dashboard",
+      "label": "莲花",
+      "category": "zhishi",
+      "aliases": [],
+      "source": "知时 · 2026-11 设计稿",
+      "rights": "project-reuse",
+      "defaultVariant": "color",
+      "variants": {
+        "color": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/b383e15dd490eee1d4ea7205c28586070b65d36457d4134dbb7f256f2416840d.webp",
+          "sha256": "b383e15dd490eee1d4ea7205c28586070b65d36457d4134dbb7f256f2416840d",
+          "format": "webp",
+          "bytes": 26496
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/bfdc958d51d0a5fe97d8ee8236cfc5de8f39776725360b75fa6d2c45b60781bb.webp",
+          "sha256": "bfdc958d51d0a5fe97d8ee8236cfc5de8f39776725360b75fa6d2c45b60781bb",
+          "format": "webp",
+          "bytes": 13124
+        }
+      }
+    },
+    {
+      "id": "zhishi.liuli.chart-pie",
+      "label": "五色扇",
+      "category": "zhishi",
+      "aliases": [],
+      "source": "知时 · 2026-11 设计稿",
+      "rights": "project-reuse",
+      "defaultVariant": "color",
+      "variants": {
+        "color": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/48d5eb8e00a84d547cc7fda81542b271938f45550f7b6cf4b99a591aa9863198.webp",
+          "sha256": "48d5eb8e00a84d547cc7fda81542b271938f45550f7b6cf4b99a591aa9863198",
+          "format": "webp",
+          "bytes": 31202
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/80d6b38c0d3de43489e30527362c5c8e5462e53726fe8986ae3585e87071e323.webp",
+          "sha256": "80d6b38c0d3de43489e30527362c5c8e5462e53726fe8986ae3585e87071e323",
+          "format": "webp",
+          "bytes": 15812
+        }
+      }
+    },
+    {
+      "id": "zhishi.liuli.location",
+      "label": "亭阁",
+      "category": "zhishi",
+      "aliases": [],
+      "source": "知时 · 2026-11 设计稿",
+      "rights": "project-reuse",
+      "defaultVariant": "color",
+      "variants": {
+        "color": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/d7d2bd31a6eb9192ad6d78cfae0760ed9502a53b58b01f9e7ba2f8775c800c96.webp",
+          "sha256": "d7d2bd31a6eb9192ad6d78cfae0760ed9502a53b58b01f9e7ba2f8775c800c96",
+          "format": "webp",
+          "bytes": 32236
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/de6dbc0e021f0a9178b5c8c8fa9a178f7b40b618bd89370d07229dedc1166556.webp",
+          "sha256": "de6dbc0e021f0a9178b5c8c8fa9a178f7b40b618bd89370d07229dedc1166556",
+          "format": "webp",
+          "bytes": 16498
+        }
+      }
+    },
+    {
+      "id": "zhishi.liuli.network",
+      "label": "盘长结",
+      "category": "zhishi",
+      "aliases": [],
+      "source": "知时 · 2026-11 设计稿",
+      "rights": "project-reuse",
+      "defaultVariant": "color",
+      "variants": {
+        "color": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/1a413837cec2813b14a4ced2a7860de2180ef0384a936eae403f2a3070e05fa9.webp",
+          "sha256": "1a413837cec2813b14a4ced2a7860de2180ef0384a936eae403f2a3070e05fa9",
+          "format": "webp",
+          "bytes": 31520
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/049e6d44ae52cbe31a910334013ee656214b11012c63145f99ccc5354772ac90.webp",
+          "sha256": "049e6d44ae52cbe31a910334013ee656214b11012c63145f99ccc5354772ac90",
+          "format": "webp",
+          "bytes": 16762
+        }
+      }
+    },
+    {
+      "id": "zhishi.liuli.catalog",
+      "label": "竹简",
+      "category": "zhishi",
+      "aliases": [],
+      "source": "知时 · 2026-11 设计稿",
+      "rights": "project-reuse",
+      "defaultVariant": "color",
+      "variants": {
+        "color": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/4a817e7c1400c105af243b42aed8a03cafd14127dc44dd0f0340f9e96b100512.webp",
+          "sha256": "4a817e7c1400c105af243b42aed8a03cafd14127dc44dd0f0340f9e96b100512",
+          "format": "webp",
+          "bytes": 29028
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/8ac3ebec795190e7ad8d26fafad1141929cbbc86a2172ea0031cfea74e832d10.webp",
+          "sha256": "8ac3ebec795190e7ad8d26fafad1141929cbbc86a2172ea0031cfea74e832d10",
+          "format": "webp",
+          "bytes": 14064
+        }
+      }
+    },
+    {
+      "id": "zhishi.liuli.calendar",
+      "label": "台历",
+      "category": "zhishi",
+      "aliases": [],
+      "source": "知时 · 2026-11 设计稿",
+      "rights": "project-reuse",
+      "defaultVariant": "color",
+      "variants": {
+        "color": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/7a6bc903f783ac77a63b922df5fd5d1ff477a4114fe0ba1cddea61495e5b9dc3.webp",
+          "sha256": "7a6bc903f783ac77a63b922df5fd5d1ff477a4114fe0ba1cddea61495e5b9dc3",
+          "format": "webp",
+          "bytes": 24010
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/8aed88468a48219f37f03c655b8257b298891e0ad6a9d7b1cd88726b5b890d13.webp",
+          "sha256": "8aed88468a48219f37f03c655b8257b298891e0ad6a9d7b1cd88726b5b890d13",
+          "format": "webp",
+          "bytes": 11902
+        }
+      }
+    },
+    {
+      "id": "zhishi.liuli.task",
+      "label": "笔札",
+      "category": "zhishi",
+      "aliases": [],
+      "source": "知时 · 2026-11 设计稿",
+      "rights": "project-reuse",
+      "defaultVariant": "color",
+      "variants": {
+        "color": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/a22b5a8b8fff177a37b020d653f92d1184111b0dce21018d7181bc0a47d2d260.webp",
+          "sha256": "a22b5a8b8fff177a37b020d653f92d1184111b0dce21018d7181bc0a47d2d260",
+          "format": "webp",
+          "bytes": 26380
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/11448b243c7c13c83415a420c78a76736f14846958e9280144f9a813650616e6.webp",
+          "sha256": "11448b243c7c13c83415a420c78a76736f14846958e9280144f9a813650616e6",
+          "format": "webp",
+          "bytes": 13392
+        }
+      }
+    },
+    {
+      "id": "zhishi.liuli.target",
+      "label": "箭靶",
+      "category": "zhishi",
+      "aliases": [],
+      "source": "知时 · 2026-11 设计稿",
+      "rights": "project-reuse",
+      "defaultVariant": "color",
+      "variants": {
+        "color": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/d479271599d6727dd515c54ed7c9dc5c3d2dd88aca65da636889a46bc83345c1.webp",
+          "sha256": "d479271599d6727dd515c54ed7c9dc5c3d2dd88aca65da636889a46bc83345c1",
+          "format": "webp",
+          "bytes": 26200
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/660e39aa7c22f1fc1d87f7784c9372a30334853b53b05e40e6f986afb0eebe28.webp",
+          "sha256": "660e39aa7c22f1fc1d87f7784c9372a30334853b53b05e40e6f986afb0eebe28",
+          "format": "webp",
+          "bytes": 13306
+        }
+      }
+    },
+    {
+      "id": "zhishi.liuli.censer",
+      "label": "香炉",
+      "category": "zhishi",
+      "aliases": [],
+      "source": "知时 · 2026-11 设计稿",
+      "rights": "project-reuse",
+      "defaultVariant": "color",
+      "variants": {
+        "color": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/ef96a14190b795a24bacb2c07f21d8737ba16fe1c5f07009a2fffa611da3ee06.webp",
+          "sha256": "ef96a14190b795a24bacb2c07f21d8737ba16fe1c5f07009a2fffa611da3ee06",
+          "format": "webp",
+          "bytes": 27002
+        },
+        "browse": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/b766db4d01e878c262c751d46e7ae264ee89386a7954dbf799b36f97f49d2127.webp",
+          "sha256": "b766db4d01e878c262c751d46e7ae264ee89386a7954dbf799b36f97f49d2127",
+          "format": "webp",
+          "bytes": 13510
+        }
+      }
+    },
+    {
+      "id": "product.zhishi",
+      "label": "知时 · 归燕",
+      "category": "products",
+      "aliases": [],
+      "source": "知时 · 2026-11 设计稿",
+      "rights": "project-reuse",
+      "defaultVariant": "original",
+      "variants": {
+        "original": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/3e29d8f680bf3b61a785ddaa63b520744944e6beac910154e09a56723296a94f.svg",
+          "sha256": "3e29d8f680bf3b61a785ddaa63b520744944e6beac910154e09a56723296a94f",
+          "format": "svg",
+          "bytes": 1129
+        }
+      }
+    },
+    {
+      "id": "zhishi.control.user",
+      "label": "用户",
+      "category": "zhishi",
+      "aliases": [],
+      "source": "知时 · 2026-11 设计稿",
+      "rights": "project-reuse",
+      "defaultVariant": "outline",
+      "variants": {
+        "outline": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/d3fef938f619f4281e1e6bd2801cb868dba137ef2ace83bc177f38ca625efa04.svg",
+          "sha256": "d3fef938f619f4281e1e6bd2801cb868dba137ef2ace83bc177f38ca625efa04",
+          "format": "svg",
+          "bytes": 228
+        }
+      }
+    },
+    {
+      "id": "zhishi.control.settings",
+      "label": "设置",
+      "category": "zhishi",
+      "aliases": [],
+      "source": "知时 · 2026-11 设计稿",
+      "rights": "project-reuse",
+      "defaultVariant": "outline",
+      "variants": {
+        "outline": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/82d24df256e011af17775ea6e8f8a8aa10e180414ad809d951317ab51b1ad673.svg",
+          "sha256": "82d24df256e011af17775ea6e8f8a8aa10e180414ad809d951317ab51b1ad673",
+          "format": "svg",
+          "bytes": 253
+        }
+      }
+    },
+    {
+      "id": "zhishi.control.sidebar-panel",
+      "label": "侧栏",
+      "category": "zhishi",
+      "aliases": [],
+      "source": "知时 · 2026-11 设计稿",
+      "rights": "project-reuse",
+      "defaultVariant": "outline",
+      "variants": {
+        "outline": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/b4c2981ce7771b8da68ea011f21b729d1757676efc4c11134138351a1b5e0b24.svg",
+          "sha256": "b4c2981ce7771b8da68ea011f21b729d1757676efc4c11134138351a1b5e0b24",
+          "format": "svg",
+          "bytes": 198
+        }
+      }
+    },
+    {
+      "id": "zhishi.control.close",
+      "label": "关闭",
+      "category": "zhishi",
+      "aliases": [],
+      "source": "知时 · 2026-11 设计稿",
+      "rights": "project-reuse",
+      "defaultVariant": "outline",
+      "variants": {
+        "outline": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/382f7f2d6f3a2b0fbfad214ccc42019a7d324befc78e4ce34cc98c1d0a8eb011.svg",
+          "sha256": "382f7f2d6f3a2b0fbfad214ccc42019a7d324befc78e4ce34cc98c1d0a8eb011",
+          "format": "svg",
+          "bytes": 198
+        }
+      }
+    },
+    {
+      "id": "zhishi.control.add",
+      "label": "新增",
+      "category": "zhishi",
+      "aliases": [],
+      "source": "知时 · 2026-11 设计稿",
+      "rights": "project-reuse",
+      "defaultVariant": "outline",
+      "variants": {
+        "outline": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/2bf4f531d1a6a1b3b413f0a3fcb489ed3a83da70b6389940cb5e7f51e8655e2d.svg",
+          "sha256": "2bf4f531d1a6a1b3b413f0a3fcb489ed3a83da70b6389940cb5e7f51e8655e2d",
+          "format": "svg",
+          "bytes": 194
+        }
+      }
+    },
+    {
+      "id": "zhishi.control.check",
+      "label": "完成",
+      "category": "zhishi",
+      "aliases": [],
+      "source": "知时 · 2026-11 设计稿",
+      "rights": "project-reuse",
+      "defaultVariant": "outline",
+      "variants": {
+        "outline": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/54203969197f6bf54ad47f49bec0c894a8488bac278f43c68e4c515a7750a2c1.svg",
+          "sha256": "54203969197f6bf54ad47f49bec0c894a8488bac278f43c68e4c515a7750a2c1",
+          "format": "svg",
+          "bytes": 192
+        }
+      }
+    },
+    {
+      "id": "zhishi.control.chevron-right",
+      "label": "下一级",
+      "category": "zhishi",
+      "aliases": [],
+      "source": "知时 · 2026-11 设计稿",
+      "rights": "project-reuse",
+      "defaultVariant": "outline",
+      "variants": {
+        "outline": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/a39350732037e986031516bad0be7cc37461419b4eedf7bb3c6d88a8d77b602c.svg",
+          "sha256": "a39350732037e986031516bad0be7cc37461419b4eedf7bb3c6d88a8d77b602c",
+          "format": "svg",
+          "bytes": 190
+        }
+      }
+    },
+    {
+      "id": "zhishi.control.chevron-down",
+      "label": "展开",
+      "category": "zhishi",
+      "aliases": [],
+      "source": "知时 · 2026-11 设计稿",
+      "rights": "project-reuse",
+      "defaultVariant": "outline",
+      "variants": {
+        "outline": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/0c307a942650588697caa5df6d8fa3aeb868c1502f5a1290020db458055ca9fe.svg",
+          "sha256": "0c307a942650588697caa5df6d8fa3aeb868c1502f5a1290020db458055ca9fe",
+          "format": "svg",
+          "bytes": 190
+        }
+      }
+    },
+    {
+      "id": "zhishi.control.search",
+      "label": "搜索",
+      "category": "zhishi",
+      "aliases": [],
+      "source": "知时 · 2026-11 设计稿",
+      "rights": "project-reuse",
+      "defaultVariant": "outline",
+      "variants": {
+        "outline": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/74a52ae55796ef9e70d673e8cbc323f8eff1b63564d41b421850e18d8121b621.svg",
+          "sha256": "74a52ae55796ef9e70d673e8cbc323f8eff1b63564d41b421850e18d8121b621",
+          "format": "svg",
+          "bytes": 231
+        }
+      }
+    },
+    {
+      "id": "zhishi.control.info",
+      "label": "提示",
+      "category": "zhishi",
+      "aliases": [],
+      "source": "知时 · 2026-11 设计稿",
+      "rights": "project-reuse",
+      "defaultVariant": "outline",
+      "variants": {
+        "outline": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/64bd5b70fab0495f9a31dc5abc3739b36792d0437b29b2e958fd5cc35faef035.svg",
+          "sha256": "64bd5b70fab0495f9a31dc5abc3739b36792d0437b29b2e958fd5cc35faef035",
+          "format": "svg",
+          "bytes": 217
+        }
+      }
+    },
+    {
+      "id": "zhishi.control.back",
+      "label": "返回",
+      "category": "zhishi",
+      "aliases": [],
+      "source": "知时 · 2026-11 设计稿",
+      "rights": "project-reuse",
+      "defaultVariant": "outline",
+      "variants": {
+        "outline": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/c3af63060dcbbda4c718fcad67e99b8876df50b810bf0c10389ddd58a6a5de42.svg",
+          "sha256": "c3af63060dcbbda4c718fcad67e99b8876df50b810bf0c10389ddd58a6a5de42",
+          "format": "svg",
+          "bytes": 199
+        }
+      }
+    },
+    {
+      "id": "bot.feishu",
+      "label": "飞书助手",
+      "category": "builtin-bots",
+      "aliases": [],
+      "source": "Geetimer 内置助手",
+      "rights": "project-reuse",
+      "defaultVariant": "animated",
+      "variants": {
+        "animated": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/c53adef0c2245d32c5657a2305de6834a90490917b1580e2fedfa5b27c482e54.svg",
+          "sha256": "c53adef0c2245d32c5657a2305de6834a90490917b1580e2fedfa5b27c482e54",
+          "format": "svg",
+          "bytes": 14058
+        },
+        "static": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/84be6ae49a593f44424feddb4dccdab12cb2afb1bb610e257cd2332c2806ced8.svg",
+          "sha256": "84be6ae49a593f44424feddb4dccdab12cb2afb1bb610e257cd2332c2806ced8",
+          "format": "svg",
+          "bytes": 12108
+        },
+        "webp": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/39b7c600f5424ac113e60980bbf5187ce619f610611c2d6e2010c02552f9b6b5.webp",
+          "sha256": "39b7c600f5424ac113e60980bbf5187ce619f610611c2d6e2010c02552f9b6b5",
+          "format": "webp",
+          "bytes": 7362
+        },
+        "smallAnimated": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/88ea5055e504890659dd6256d8bd630c36e1b797dabdf0e3ef82be745d2a3f14.svg",
+          "sha256": "88ea5055e504890659dd6256d8bd630c36e1b797dabdf0e3ef82be745d2a3f14",
+          "format": "svg",
+          "bytes": 6518
+        },
+        "smallWebp": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/5ef9e7bab125d6c4a320fd0916dd523b22679406d7c92ca42db6d890eb92b082.webp",
+          "sha256": "5ef9e7bab125d6c4a320fd0916dd523b22679406d7c92ca42db6d890eb92b082",
+          "format": "webp",
+          "bytes": 3432
+        }
+      }
+    },
+    {
+      "id": "bot.goldmine",
+      "label": "小金矿 Bot",
+      "category": "builtin-bots",
+      "aliases": [],
+      "source": "Geetimer 内置助手",
+      "rights": "project-reuse",
+      "defaultVariant": "animated",
+      "variants": {
+        "animated": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/82f2ed9410eebbf2910de018cf8f5f8f65da2aa7d3136ee4573aa007a129cc11.svg",
+          "sha256": "82f2ed9410eebbf2910de018cf8f5f8f65da2aa7d3136ee4573aa007a129cc11",
+          "format": "svg",
+          "bytes": 15383
+        },
+        "static": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/627c94e8f39e2eba82aad6a2a08a8cc9ca98109e5fc1fe97819ec879bafe9e39.svg",
+          "sha256": "627c94e8f39e2eba82aad6a2a08a8cc9ca98109e5fc1fe97819ec879bafe9e39",
+          "format": "svg",
+          "bytes": 12857
+        },
+        "webp": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/35c61c10eb524c86195778120169b22e3c3daed1d7ab6ba1ffd2f3b261fb0332.webp",
+          "sha256": "35c61c10eb524c86195778120169b22e3c3daed1d7ab6ba1ffd2f3b261fb0332",
+          "format": "webp",
+          "bytes": 7894
+        },
+        "smallAnimated": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/b3e12682bc22c130540dc73ad1d50e943a4474198c40a081eb8b9ec8102798d8.svg",
+          "sha256": "b3e12682bc22c130540dc73ad1d50e943a4474198c40a081eb8b9ec8102798d8",
+          "format": "svg",
+          "bytes": 7295
+        },
+        "smallWebp": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/8f13464e572b73bcc50ec4566a740e650637326deda84a3a1b6f3bd4ee242e70.webp",
+          "sha256": "8f13464e572b73bcc50ec4566a740e650637326deda84a3a1b6f3bd4ee242e70",
+          "format": "webp",
+          "bytes": 3632
+        }
+      }
+    },
+    {
+      "id": "bot.gourd",
+      "label": "小葫芦 Bot",
+      "category": "builtin-bots",
+      "aliases": [],
+      "source": "Geetimer 内置助手",
+      "rights": "project-reuse",
+      "defaultVariant": "animated",
+      "variants": {
+        "animated": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/8906953e8dd7a896b0e4fcf75312501eadd5d8d98d83ecd473f26a1f98fb3d0f.svg",
+          "sha256": "8906953e8dd7a896b0e4fcf75312501eadd5d8d98d83ecd473f26a1f98fb3d0f",
+          "format": "svg",
+          "bytes": 15739
+        },
+        "static": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/223eb2f8209c17310914b870498089f3aa18c08d22c0710b1bc4152c67ccffa9.svg",
+          "sha256": "223eb2f8209c17310914b870498089f3aa18c08d22c0710b1bc4152c67ccffa9",
+          "format": "svg",
+          "bytes": 13795
+        },
+        "webp": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/b16e481dbee77c959a3fdd6d3c681917bcb6a63e0e4731b2034ffa9d22059061.webp",
+          "sha256": "b16e481dbee77c959a3fdd6d3c681917bcb6a63e0e4731b2034ffa9d22059061",
+          "format": "webp",
+          "bytes": 8098
+        },
+        "smallAnimated": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/f4516b731e7fbd86e31325c984b97a878bfce0339db79031b9dacdef6802705f.svg",
+          "sha256": "f4516b731e7fbd86e31325c984b97a878bfce0339db79031b9dacdef6802705f",
+          "format": "svg",
+          "bytes": 6807
+        },
+        "smallWebp": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/b69a6c02b039a29a7c19d945ff4903381bac45463efade4dae678ec0873c8b00.webp",
+          "sha256": "b69a6c02b039a29a7c19d945ff4903381bac45463efade4dae678ec0873c8b00",
+          "format": "webp",
+          "bytes": 3456
+        }
+      }
+    },
+    {
+      "id": "bot.xiaoputao",
+      "label": "小葡萄 Bot",
+      "category": "builtin-bots",
+      "aliases": [],
+      "source": "Geetimer 内置助手",
+      "rights": "project-reuse",
+      "defaultVariant": "animated",
+      "variants": {
+        "animated": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/23b9f80e0cf4169c50fe0edb915f1faa68366417b97e229bd2fa7507e41f78cc.svg",
+          "sha256": "23b9f80e0cf4169c50fe0edb915f1faa68366417b97e229bd2fa7507e41f78cc",
+          "format": "svg",
+          "bytes": 16165
+        },
+        "static": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/dd1f2e5c6fd69169d44d0e14b603a9249d6235528b7a2394c7954f2b47e59ce6.svg",
+          "sha256": "dd1f2e5c6fd69169d44d0e14b603a9249d6235528b7a2394c7954f2b47e59ce6",
+          "format": "svg",
+          "bytes": 14774
+        },
+        "webp": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/9fa71dbe087edf504f323b7d512075c3c540a342f814190e572ecd54f28976e4.webp",
+          "sha256": "9fa71dbe087edf504f323b7d512075c3c540a342f814190e572ecd54f28976e4",
+          "format": "webp",
+          "bytes": 8554
+        },
+        "smallAnimated": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/3bf4cdc6bf071466ea926c5457a796b8a424bd2ee0bd344508d36eb19e51fad7.svg",
+          "sha256": "3bf4cdc6bf071466ea926c5457a796b8a424bd2ee0bd344508d36eb19e51fad7",
+          "format": "svg",
+          "bytes": 7063
+        },
+        "smallWebp": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/78ebe360fe509dd5d08e1dae74e49e29680b3309fabe6512dca01ca71082cc36.webp",
+          "sha256": "78ebe360fe509dd5d08e1dae74e49e29680b3309fabe6512dca01ca71082cc36",
+          "format": "webp",
+          "bytes": 4044
+        }
+      }
+    },
+    {
+      "id": "bot.xiaohonghua",
+      "label": "小红花 Bot",
+      "category": "builtin-bots",
+      "aliases": [],
+      "source": "Geetimer 内置助手",
+      "rights": "project-reuse",
+      "defaultVariant": "animated",
+      "variants": {
+        "animated": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/0badaf0335c0a6c62c2f31b726772fa1cfe5a1f429e5837fc3f94eb70e2c8691.svg",
+          "sha256": "0badaf0335c0a6c62c2f31b726772fa1cfe5a1f429e5837fc3f94eb70e2c8691",
+          "format": "svg",
+          "bytes": 17469
+        },
+        "static": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/848e1c291227e3db31243837ad2aa2a5a55e88e2e62bd3fd530964ee330b0cbe.svg",
+          "sha256": "848e1c291227e3db31243837ad2aa2a5a55e88e2e62bd3fd530964ee330b0cbe",
+          "format": "svg",
+          "bytes": 16078
+        },
+        "webp": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/cb18af303d7bf323182364086e6ce259c2a9023dc832f6c805c602c400c8f816.webp",
+          "sha256": "cb18af303d7bf323182364086e6ce259c2a9023dc832f6c805c602c400c8f816",
+          "format": "webp",
+          "bytes": 9318
+        },
+        "smallAnimated": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/da26baaacf6327a53787cf652ebe7c1f3a17aa55cb8f4a91cac7331349829bb9.svg",
+          "sha256": "da26baaacf6327a53787cf652ebe7c1f3a17aa55cb8f4a91cac7331349829bb9",
+          "format": "svg",
+          "bytes": 7513
+        },
+        "smallWebp": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/0140dc0524b04f00cd1b13200cd999d735c5aceb313ca6edfc34faa9d621dacf.webp",
+          "sha256": "0140dc0524b04f00cd1b13200cd999d735c5aceb313ca6edfc34faa9d621dacf",
+          "format": "webp",
+          "bytes": 4420
+        }
+      }
+    },
+    {
+      "id": "bot.xiaosuanpan",
+      "label": "小算盘 Bot",
+      "category": "builtin-bots",
+      "aliases": [],
+      "source": "Geetimer 内置助手",
+      "rights": "project-reuse",
+      "defaultVariant": "animated",
+      "variants": {
+        "animated": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/9dee0b56ad3fbbf76634e21ad3697f64838396b84709644a8afa622944712d79.svg",
+          "sha256": "9dee0b56ad3fbbf76634e21ad3697f64838396b84709644a8afa622944712d79",
+          "format": "svg",
+          "bytes": 16797
+        },
+        "static": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/a2d9a8a33a0038f51efc8616c5ef1ef11d88764879e3e424f53c3c620c68f34e.svg",
+          "sha256": "a2d9a8a33a0038f51efc8616c5ef1ef11d88764879e3e424f53c3c620c68f34e",
+          "format": "svg",
+          "bytes": 15406
+        },
+        "webp": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/3ea8d1830429362945f3874dd83b2f116083f174dfc955357e3caf9d2a8e8d6f.webp",
+          "sha256": "3ea8d1830429362945f3874dd83b2f116083f174dfc955357e3caf9d2a8e8d6f",
+          "format": "webp",
+          "bytes": 9818
+        },
+        "smallAnimated": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/b677db81b05cedfb910b8d8ea649d1387a6544fc47331dc85a0ddd1fcbd51b43.svg",
+          "sha256": "b677db81b05cedfb910b8d8ea649d1387a6544fc47331dc85a0ddd1fcbd51b43",
+          "format": "svg",
+          "bytes": 7607
+        },
+        "smallWebp": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/75061c5d874ca0210bfd6c3fd2794b449aa4ee5bc36fadd919e2194092323ccf.webp",
+          "sha256": "75061c5d874ca0210bfd6c3fd2794b449aa4ee5bc36fadd919e2194092323ccf",
+          "format": "webp",
+          "bytes": 4422
+        }
+      }
+    },
+    {
+      "id": "bot.xiaozishu",
+      "label": "小紫薯 Bot",
+      "category": "builtin-bots",
+      "aliases": [],
+      "source": "Geetimer 内置助手",
+      "rights": "project-reuse",
+      "defaultVariant": "animated",
+      "variants": {
+        "animated": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/ca8886bd6b52f6576fd3c4cb16467d8e0d394d59be2eed548e111c45bd1b77a0.svg",
+          "sha256": "ca8886bd6b52f6576fd3c4cb16467d8e0d394d59be2eed548e111c45bd1b77a0",
+          "format": "svg",
+          "bytes": 15485
+        },
+        "static": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/3d134cdff292356fd3468d5a2d03b90e20ce6fe712efb6944b23c4f9a11edece.svg",
+          "sha256": "3d134cdff292356fd3468d5a2d03b90e20ce6fe712efb6944b23c4f9a11edece",
+          "format": "svg",
+          "bytes": 14094
+        },
+        "webp": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/749a26381d8691ebe6260e4bb3cab46b3ced2433cffaa8e0751dd773717914ac.webp",
+          "sha256": "749a26381d8691ebe6260e4bb3cab46b3ced2433cffaa8e0751dd773717914ac",
+          "format": "webp",
+          "bytes": 8638
+        },
+        "smallAnimated": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/b000790f25fe48b05975a1a10678f1656299a67c35754f386a45e0b5f4e66432.svg",
+          "sha256": "b000790f25fe48b05975a1a10678f1656299a67c35754f386a45e0b5f4e66432",
+          "format": "svg",
+          "bytes": 6899
+        },
+        "smallWebp": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/90422f9b63109fc63a5da85bd8975161058bc7e0af7e657a599141ac6d6d40b3.webp",
+          "sha256": "90422f9b63109fc63a5da85bd8975161058bc7e0af7e657a599141ac6d6d40b3",
+          "format": "webp",
+          "bytes": 3840
+        }
+      }
+    },
+    {
+      "id": "bot.xiaotaiyang",
+      "label": "小太阳 Bot",
+      "category": "builtin-bots",
+      "aliases": [],
+      "source": "Geetimer 内置助手",
+      "rights": "project-reuse",
+      "defaultVariant": "animated",
+      "variants": {
+        "animated": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/3fb995009da2c26f48de8af452c9be90817a8e3254c039ac671f4502bb312c80.svg",
+          "sha256": "3fb995009da2c26f48de8af452c9be90817a8e3254c039ac671f4502bb312c80",
+          "format": "svg",
+          "bytes": 14391
+        },
+        "static": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/4146fd1d6aaf4c4e8a0cc3745fd30f7bf5df8ee28ade61674dcd3fe7d8b1f187.svg",
+          "sha256": "4146fd1d6aaf4c4e8a0cc3745fd30f7bf5df8ee28ade61674dcd3fe7d8b1f187",
+          "format": "svg",
+          "bytes": 13000
+        },
+        "webp": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/ea46d9d0014fd809dc2e09614c8de6fdaf2fa9b23386ada6043bc70b41b317bb.webp",
+          "sha256": "ea46d9d0014fd809dc2e09614c8de6fdaf2fa9b23386ada6043bc70b41b317bb",
+          "format": "webp",
+          "bytes": 6274
+        },
+        "smallAnimated": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/53333e474329c61ef30103fa5594ddbd8fe4d6a6ca7fe1090c2a87f9a8e234a6.svg",
+          "sha256": "53333e474329c61ef30103fa5594ddbd8fe4d6a6ca7fe1090c2a87f9a8e234a6",
+          "format": "svg",
+          "bytes": 5539
+        },
+        "smallWebp": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/cb6d886a344b7258874b8e58cf8da86f9eacaff6316140a1e6d152ee5a9a4f5c.webp",
+          "sha256": "cb6d886a344b7258874b8e58cf8da86f9eacaff6316140a1e6d152ee5a9a4f5c",
+          "format": "webp",
+          "bytes": 3926
+        }
+      }
+    },
+    {
+      "id": "bot.xiaodianwei",
+      "label": "小点位 Bot",
+      "category": "builtin-bots",
+      "aliases": [],
+      "source": "Geetimer 内置助手",
+      "rights": "project-reuse",
+      "defaultVariant": "animated",
+      "variants": {
+        "animated": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/9edc1b67cd0fa11ef43eb4df808bcaac0f5196332498582eb92f449338f8a756.svg",
+          "sha256": "9edc1b67cd0fa11ef43eb4df808bcaac0f5196332498582eb92f449338f8a756",
+          "format": "svg",
+          "bytes": 14015
+        },
+        "static": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/6bc5dd7cce7e480b65390eef28fe59e39c84dcb09fd3b26385b18a50feb4f6fa.svg",
+          "sha256": "6bc5dd7cce7e480b65390eef28fe59e39c84dcb09fd3b26385b18a50feb4f6fa",
+          "format": "svg",
+          "bytes": 12624
+        },
+        "webp": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/28af72b182810c68df8c325c8a78f9e2e0d097ad4f0a417ccde15303c09655aa.webp",
+          "sha256": "28af72b182810c68df8c325c8a78f9e2e0d097ad4f0a417ccde15303c09655aa",
+          "format": "webp",
+          "bytes": 5982
+        },
+        "smallAnimated": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/51545066d1f932a14d197d386aeb9c46d1e94792b3070e34fd0e8c5f16a4db8c.svg",
+          "sha256": "51545066d1f932a14d197d386aeb9c46d1e94792b3070e34fd0e8c5f16a4db8c",
+          "format": "svg",
+          "bytes": 5447
+        },
+        "smallWebp": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/c344ad7c93a5756d701510c9d1b657f22ac16cbf1c7d1fd44d2a9fa430f196db.webp",
+          "sha256": "c344ad7c93a5756d701510c9d1b657f22ac16cbf1c7d1fd44d2a9fa430f196db",
+          "format": "webp",
+          "bytes": 3638
+        }
+      }
+    },
+    {
+      "id": "bot.yuanmaxiang",
+      "label": "元码象 Bot",
+      "category": "builtin-bots",
+      "aliases": [],
+      "source": "Geetimer 内置助手",
+      "rights": "project-reuse",
+      "defaultVariant": "animated",
+      "variants": {
+        "animated": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/1d5969d1e206802965cf5c1b1b544f95f09f2455be4d3a98d2f20760d9c413c5.svg",
+          "sha256": "1d5969d1e206802965cf5c1b1b544f95f09f2455be4d3a98d2f20760d9c413c5",
+          "format": "svg",
+          "bytes": 13587
+        },
+        "static": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/db4eab87df61448bc3cd6c5a0502de3ec30e50e8c5c56f3da2b116b0abe675f1.svg",
+          "sha256": "db4eab87df61448bc3cd6c5a0502de3ec30e50e8c5c56f3da2b116b0abe675f1",
+          "format": "svg",
+          "bytes": 12196
+        },
+        "webp": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/563fa576941f4dc4ff73d7275b8dd3ee92538815f9a28c5fe7735fdc938822c8.webp",
+          "sha256": "563fa576941f4dc4ff73d7275b8dd3ee92538815f9a28c5fe7735fdc938822c8",
+          "format": "webp",
+          "bytes": 5626
+        },
+        "smallAnimated": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/d48776b7ea99727bc3991788b4ea02517b07dcbf59bd10924cd552b6cfc89d5c.svg",
+          "sha256": "d48776b7ea99727bc3991788b4ea02517b07dcbf59bd10924cd552b6cfc89d5c",
+          "format": "svg",
+          "bytes": 6109
+        },
+        "smallWebp": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/63f43db56c30ceb0bed6830251e5f2be9195fa2e21933a4b6673a99cc08c8a4c.webp",
+          "sha256": "63f43db56c30ceb0bed6830251e5f2be9195fa2e21933a4b6673a99cc08c8a4c",
+          "format": "webp",
+          "bytes": 2996
+        }
+      }
+    },
+    {
+      "id": "bot.suyuanli",
+      "label": "溯源狸 Bot",
+      "category": "builtin-bots",
+      "aliases": [],
+      "source": "Geetimer 内置助手",
+      "rights": "project-reuse",
+      "defaultVariant": "animated",
+      "variants": {
+        "animated": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/949f5707666af631bec12932f07e9e27dfb38cc6b8fd4e4ecb7543a91d277ee4.svg",
+          "sha256": "949f5707666af631bec12932f07e9e27dfb38cc6b8fd4e4ecb7543a91d277ee4",
+          "format": "svg",
+          "bytes": 14231
+        },
+        "static": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/c5a7d407efac80051d572347e160ec2ca6ce1e66440ea0c01ec35dd2ebe923a0.svg",
+          "sha256": "c5a7d407efac80051d572347e160ec2ca6ce1e66440ea0c01ec35dd2ebe923a0",
+          "format": "svg",
+          "bytes": 12840
+        },
+        "webp": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/f91eb46b09486e1efd07ceb9342333e82658ca7762e87a7a7694120217145e59.webp",
+          "sha256": "f91eb46b09486e1efd07ceb9342333e82658ca7762e87a7a7694120217145e59",
+          "format": "webp",
+          "bytes": 6068
+        },
+        "smallAnimated": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/2955bd7e6076bb7e63dd181e52908dc41614b7a0f0e15b1cc46dd6fc8b65e106.svg",
+          "sha256": "2955bd7e6076bb7e63dd181e52908dc41614b7a0f0e15b1cc46dd6fc8b65e106",
+          "format": "svg",
+          "bytes": 5473
+        },
+        "smallWebp": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/ff107d12a5d834dc91112479fb38dd7619e12a80e0baf7eed3ab0029e7cbd20f.webp",
+          "sha256": "ff107d12a5d834dc91112479fb38dd7619e12a80e0baf7eed3ab0029e7cbd20f",
+          "format": "webp",
+          "bytes": 3846
+        }
+      }
+    },
+    {
+      "id": "bot.xiaozongguan",
+      "label": "小总管 Bot",
+      "category": "builtin-bots",
+      "aliases": [],
+      "source": "Geetimer 内置助手",
+      "rights": "project-reuse",
+      "defaultVariant": "animated",
+      "variants": {
+        "animated": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/00f19b46e14f0590af8a21c96483aa0efdb049652b07b54261c65271ddefca74.svg",
+          "sha256": "00f19b46e14f0590af8a21c96483aa0efdb049652b07b54261c65271ddefca74",
+          "format": "svg",
+          "bytes": 14893
+        },
+        "static": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/357c660352f2fcb4870f183bdcf2227a3f49a229be49080098ec870336405bc4.svg",
+          "sha256": "357c660352f2fcb4870f183bdcf2227a3f49a229be49080098ec870336405bc4",
+          "format": "svg",
+          "bytes": 13502
+        },
+        "webp": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/6b1d0d9269d54200508bf9de1d83f134016a5ec8c116607ef5ac006079c10f94.webp",
+          "sha256": "6b1d0d9269d54200508bf9de1d83f134016a5ec8c116607ef5ac006079c10f94",
+          "format": "webp",
+          "bytes": 6418
+        },
+        "smallAnimated": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/a1ce9fd74b0e40c3d73e862576ace69a8dc60e3a59d71720f2ae3af97630d52b.svg",
+          "sha256": "a1ce9fd74b0e40c3d73e862576ace69a8dc60e3a59d71720f2ae3af97630d52b",
+          "format": "svg",
+          "bytes": 6255
+        },
+        "smallWebp": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/245300535b11ffcc0678e721f7e28f85da1af28b6e38146194dfc857a9fce367.webp",
+          "sha256": "245300535b11ffcc0678e721f7e28f85da1af28b6e38146194dfc857a9fce367",
+          "format": "webp",
+          "bytes": 3094
+        }
+      }
+    },
+    {
+      "id": "bot.zhuxu",
+      "label": "筑序 Bot",
+      "category": "builtin-bots",
+      "aliases": [],
+      "source": "Geetimer 内置助手",
+      "rights": "project-reuse",
+      "defaultVariant": "animated",
+      "variants": {
+        "animated": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/854a44a09973bc1fedba15c15ffa9b16ba5dc399df38b02c90fe0b833919cb65.svg",
+          "sha256": "854a44a09973bc1fedba15c15ffa9b16ba5dc399df38b02c90fe0b833919cb65",
+          "format": "svg",
+          "bytes": 14242
+        },
+        "static": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/23fb871be24c0c48dd5a84992edab254788e2a7d92608df187d6b936abc2db15.svg",
+          "sha256": "23fb871be24c0c48dd5a84992edab254788e2a7d92608df187d6b936abc2db15",
+          "format": "svg",
+          "bytes": 12851
+        },
+        "webp": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/01e0c163aa7c03ba63222ff58e89e20299a4340dfed53d1a5fb45232c05ed15e.webp",
+          "sha256": "01e0c163aa7c03ba63222ff58e89e20299a4340dfed53d1a5fb45232c05ed15e",
+          "format": "webp",
+          "bytes": 6472
+        },
+        "smallAnimated": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/42910516ab90bcc3d60883ef69259a4ea7775022cab377031167744f5eaff53a.svg",
+          "sha256": "42910516ab90bcc3d60883ef69259a4ea7775022cab377031167744f5eaff53a",
+          "format": "svg",
+          "bytes": 6196
+        },
+        "smallWebp": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/62fe7a3d5f08b78884ee7893897381f679066476c1b12884d5f40f6cfbb97c3f.webp",
+          "sha256": "62fe7a3d5f08b78884ee7893897381f679066476c1b12884d5f40f6cfbb97c3f",
+          "format": "webp",
+          "bytes": 2862
+        }
+      }
+    },
+    {
+      "id": "bot.xiaogongfang",
+      "label": "小工坊 Bot",
+      "category": "builtin-bots",
+      "aliases": [],
+      "source": "Geetimer 内置助手",
+      "rights": "project-reuse",
+      "defaultVariant": "animated",
+      "variants": {
+        "animated": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/3a28bfa539373ea4276da9402a6798e745dcc28f18c7c4ea755cc731661f4dd6.svg",
+          "sha256": "3a28bfa539373ea4276da9402a6798e745dcc28f18c7c4ea755cc731661f4dd6",
+          "format": "svg",
+          "bytes": 15157
+        },
+        "static": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/ca85ee81499e7c1bf62229cf6b746468214230dca3418a22714f649f346b7c7e.svg",
+          "sha256": "ca85ee81499e7c1bf62229cf6b746468214230dca3418a22714f649f346b7c7e",
+          "format": "svg",
+          "bytes": 13766
+        },
+        "webp": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/bf83a32ecbf41cf7ad516861cf37e665452f14e5fd474cf72a30928a4ea2382e.webp",
+          "sha256": "bf83a32ecbf41cf7ad516861cf37e665452f14e5fd474cf72a30928a4ea2382e",
+          "format": "webp",
+          "bytes": 6078
+        },
+        "smallAnimated": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/abd66b765ec1716e119ae46d2aefa636c67882e7996d132513a29cd45ad8843b.svg",
+          "sha256": "abd66b765ec1716e119ae46d2aefa636c67882e7996d132513a29cd45ad8843b",
+          "format": "svg",
+          "bytes": 6323
+        },
+        "smallWebp": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/a691b3a4a8a3652e520498cfc908a7500fdee8aed9c2f5b2333636121b9be6ac.webp",
+          "sha256": "a691b3a4a8a3652e520498cfc908a7500fdee8aed9c2f5b2333636121b9be6ac",
+          "format": "webp",
+          "bytes": 3276
+        }
+      }
+    },
+    {
+      "id": "bot.xiaotaizhang",
+      "label": "小台账 Bot",
+      "category": "builtin-bots",
+      "aliases": [],
+      "source": "Geetimer 内置助手",
+      "rights": "project-reuse",
+      "defaultVariant": "animated",
+      "variants": {
+        "animated": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/8122ebaab3cc2f38d6c3878e867e339c4b17de4a7a3f298094e9395fe7821539.svg",
+          "sha256": "8122ebaab3cc2f38d6c3878e867e339c4b17de4a7a3f298094e9395fe7821539",
+          "format": "svg",
+          "bytes": 14205
+        },
+        "static": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/6f227924c5e1422f2395ee42747752dbccd4bb58d07f5adc30c55ed5353a7798.svg",
+          "sha256": "6f227924c5e1422f2395ee42747752dbccd4bb58d07f5adc30c55ed5353a7798",
+          "format": "svg",
+          "bytes": 12814
+        },
+        "webp": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/8a49d6a157afc8bb845bb70756bb85e4a89d19b4e06a0c0c7a65466263ae5031.webp",
+          "sha256": "8a49d6a157afc8bb845bb70756bb85e4a89d19b4e06a0c0c7a65466263ae5031",
+          "format": "webp",
+          "bytes": 6150
+        },
+        "smallAnimated": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/47a3e5c444117b374ae76ca4a4272ed58ef971bffa15a6ee22aaa059994ef3d4.svg",
+          "sha256": "47a3e5c444117b374ae76ca4a4272ed58ef971bffa15a6ee22aaa059994ef3d4",
+          "format": "svg",
+          "bytes": 6231
+        },
+        "smallWebp": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/35afb924ddda509c36b62a993b3bb687391aed122224eb4e20f39565fd579c18.webp",
+          "sha256": "35afb924ddda509c36b62a993b3bb687391aed122224eb4e20f39565fd579c18",
+          "format": "webp",
+          "bytes": 3204
+        }
+      }
+    },
+    {
+      "id": "bot.xiaofeiyi",
+      "label": "小飞驿 Bot",
+      "category": "builtin-bots",
+      "aliases": [],
+      "source": "Geetimer 内置助手",
+      "rights": "project-reuse",
+      "defaultVariant": "animated",
+      "variants": {
+        "animated": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/8dd350bb2781e2c6d7da35f877640a91e312304c6c0bb29f42e75516e210ce71.svg",
+          "sha256": "8dd350bb2781e2c6d7da35f877640a91e312304c6c0bb29f42e75516e210ce71",
+          "format": "svg",
+          "bytes": 15325
+        },
+        "static": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/06f47077dc1905a69536fad6e4b4dd7e2dddf45849b95a472abc9a10014d8ad4.svg",
+          "sha256": "06f47077dc1905a69536fad6e4b4dd7e2dddf45849b95a472abc9a10014d8ad4",
+          "format": "svg",
+          "bytes": 13934
+        },
+        "webp": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/e70887d210609e1ec53f7342049cdd0282f3142af050170dbdb945aae408f65a.webp",
+          "sha256": "e70887d210609e1ec53f7342049cdd0282f3142af050170dbdb945aae408f65a",
+          "format": "webp",
+          "bytes": 6558
+        },
+        "smallAnimated": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/b0176b14bc7e9cec8d1413b9eded9a44a4f4ffe6a08707381c0e8c576b33e937.svg",
+          "sha256": "b0176b14bc7e9cec8d1413b9eded9a44a4f4ffe6a08707381c0e8c576b33e937",
+          "format": "svg",
+          "bytes": 6575
+        },
+        "smallWebp": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/dd612f91efc1146b4fe446deb84ee9639d816a1da0552fab065504c3d8928c5e.webp",
+          "sha256": "dd612f91efc1146b4fe446deb84ee9639d816a1da0552fab065504c3d8928c5e",
+          "format": "webp",
+          "bytes": 3570
+        }
+      }
+    },
+    {
+      "id": "bot.zhishi",
+      "label": "知时 Bot",
+      "category": "builtin-bots",
+      "aliases": [],
+      "source": "Geetimer 内置助手",
+      "rights": "project-reuse",
+      "defaultVariant": "animated",
+      "variants": {
+        "animated": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/c6fa73a7ec61cd19ef98bb6dd1733dc3c12bd470ac4bbb610ca9c0432a3349c1.svg",
+          "sha256": "c6fa73a7ec61cd19ef98bb6dd1733dc3c12bd470ac4bbb610ca9c0432a3349c1",
+          "format": "svg",
+          "bytes": 16266
+        },
+        "static": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/da3ad325738e364ef6863de8b94e7c99e43d96062dd455b8f0d2aeb27d843e03.svg",
+          "sha256": "da3ad325738e364ef6863de8b94e7c99e43d96062dd455b8f0d2aeb27d843e03",
+          "format": "svg",
+          "bytes": 14875
+        },
+        "webp": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/0e2d091c4850404801ee94f00797aab3ddc61d3d3946b0932ee6a03b384a0e94.webp",
+          "sha256": "0e2d091c4850404801ee94f00797aab3ddc61d3d3946b0932ee6a03b384a0e94",
+          "format": "webp",
+          "bytes": 6998
+        },
+        "smallAnimated": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/a642f5779e2e2d1f395849a8277d9fd59c560f445b941ca2ac5227587132ee0a.svg",
+          "sha256": "a642f5779e2e2d1f395849a8277d9fd59c560f445b941ca2ac5227587132ee0a",
+          "format": "svg",
+          "bytes": 6520
+        },
+        "smallWebp": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/b3d78b22ccd0878c167ef2b9d78589a387667c588194e680125ef0d989589e54.webp",
+          "sha256": "b3d78b22ccd0878c167ef2b9d78589a387667c588194e680125ef0d989589e54",
+          "format": "webp",
+          "bytes": 3406
+        }
+      }
+    },
+    {
+      "id": "bot.futurewarehouse",
+      "label": "未来仓 Bot",
+      "category": "builtin-bots",
+      "aliases": [],
+      "source": "Geetimer 内置助手",
+      "rights": "project-reuse",
+      "defaultVariant": "animated",
+      "variants": {
+        "animated": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/2e859edb5263ece8bdc62ba9c304abd1c5352cb51cd9bd6f82549639d94d2933.svg",
+          "sha256": "2e859edb5263ece8bdc62ba9c304abd1c5352cb51cd9bd6f82549639d94d2933",
+          "format": "svg",
+          "bytes": 12193
+        },
+        "static": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/bb9a461b21a353c6461ac67d61a334a0537861bfc6bf0eaac2d00587bced77a5.svg",
+          "sha256": "bb9a461b21a353c6461ac67d61a334a0537861bfc6bf0eaac2d00587bced77a5",
+          "format": "svg",
+          "bytes": 10802
+        },
+        "webp": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/96cca6a2af8a39900471c42e6c92e27dec82e47009b33e71867394c46879d086.webp",
+          "sha256": "96cca6a2af8a39900471c42e6c92e27dec82e47009b33e71867394c46879d086",
+          "format": "webp",
+          "bytes": 5480
+        },
+        "smallAnimated": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/678a9e725fd97c4674de2f91edf65b2621dc2e5bf2542171780acee2e6fa7aa4.svg",
+          "sha256": "678a9e725fd97c4674de2f91edf65b2621dc2e5bf2542171780acee2e6fa7aa4",
+          "format": "svg",
+          "bytes": 5911
+        },
+        "smallWebp": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/e8fe611eca18f51d32c55658a3be0e448382df427213c543b35d8ed0edc678e5.webp",
+          "sha256": "e8fe611eca18f51d32c55658a3be0e448382df427213c543b35d8ed0edc678e5",
+          "format": "webp",
+          "bytes": 3198
+        }
+      }
+    },
+    {
+      "id": "knowledge.ingredients",
+      "label": "原料库",
+      "category": "knowledge-books",
+      "aliases": [
+        "食材",
+        "原材料",
+        "原料"
+      ],
+      "source": "Leego 知识库 · 硬盘系列",
+      "rights": "project-reuse",
+      "defaultVariant": "app",
+      "variants": {
+        "app": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/e96eac011b7abf8b97b0846e05188eee637ae287135de148f7a923a6030dec77.svg",
+          "sha256": "e96eac011b7abf8b97b0846e05188eee637ae287135de148f7a923a6030dec77",
+          "format": "svg",
+          "bytes": 2316
+        },
+        "mono": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/9296696568e4d163bb05e823d6ddfa80fd4955db618c090bd4fb806cfeaa2fe9.svg",
+          "sha256": "9296696568e4d163bb05e823d6ddfa80fd4955db618c090bd4fb806cfeaa2fe9",
+          "format": "svg",
+          "bytes": 655
+        },
+        "white": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/5d4af534a076c5642263661c19dbe6a5a7a571269f0e9e0111ffcf371cdfdb33.svg",
+          "sha256": "5d4af534a076c5642263661c19dbe6a5a7a571269f0e9e0111ffcf371cdfdb33",
+          "format": "svg",
+          "bytes": 652
+        },
+        "png": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/be1b7c4950d97aea8dd3b78d67a2e116674f76389100621741ea9e1bb3e28c47.png",
+          "sha256": "be1b7c4950d97aea8dd3b78d67a2e116674f76389100621741ea9e1bb3e28c47",
+          "format": "png",
+          "bytes": 4905
+        }
+      }
+    },
+    {
+      "id": "knowledge.recipes",
+      "label": "配方库",
+      "category": "knowledge-books",
+      "aliases": [
+        "配比",
+        "BOM",
+        "研发"
+      ],
+      "source": "Leego 知识库 · 硬盘系列",
+      "rights": "project-reuse",
+      "defaultVariant": "app",
+      "variants": {
+        "app": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/416514341e002dd26277c167e0a9e809aa3cce0e7fa9ba341b0cb0c37e7171ad.svg",
+          "sha256": "416514341e002dd26277c167e0a9e809aa3cce0e7fa9ba341b0cb0c37e7171ad",
+          "format": "svg",
+          "bytes": 2369
+        },
+        "mono": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/bb937d8956f7509ec9bf19e6aeb1b3ad0c3fbcc0d18c08bc8fb57e9a8fb819c1.svg",
+          "sha256": "bb937d8956f7509ec9bf19e6aeb1b3ad0c3fbcc0d18c08bc8fb57e9a8fb819c1",
+          "format": "svg",
+          "bytes": 708
+        },
+        "white": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/cfb93e06494dca1a4b63ffb5808b7845edbea3c36013418039b7452a159159d7.svg",
+          "sha256": "cfb93e06494dca1a4b63ffb5808b7845edbea3c36013418039b7452a159159d7",
+          "format": "svg",
+          "bytes": 705
+        },
+        "png": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/8f695905a770760f5cd16035345e01863b503e00b7b4c055c4a75bdde288f368.png",
+          "sha256": "8f695905a770760f5cd16035345e01863b503e00b7b4c055c4a75bdde288f368",
+          "format": "png",
+          "bytes": 4976
+        }
+      }
+    },
+    {
+      "id": "knowledge.gui-models",
+      "label": "GUI 模型库",
+      "category": "knowledge-books",
+      "aliases": [
+        "GUI",
+        "3D",
+        "模型",
+        "三维"
+      ],
+      "source": "Leego 知识库 · 硬盘系列",
+      "rights": "project-reuse",
+      "defaultVariant": "app",
+      "variants": {
+        "app": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/6a6a73d204b1d819e2482f31f72fc54da02d91172c35b6484a8801bba139efae.svg",
+          "sha256": "6a6a73d204b1d819e2482f31f72fc54da02d91172c35b6484a8801bba139efae",
+          "format": "svg",
+          "bytes": 2321
+        },
+        "mono": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/da6d0f65118cbbd68a4be471895dc893fe0f88cb858318c1b32b55aa4d6fecd9.svg",
+          "sha256": "da6d0f65118cbbd68a4be471895dc893fe0f88cb858318c1b32b55aa4d6fecd9",
+          "format": "svg",
+          "bytes": 660
+        },
+        "white": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/5512db9b24653f5855c90875489389e5e1db3f7666f46842da704905ca70cc37.svg",
+          "sha256": "5512db9b24653f5855c90875489389e5e1db3f7666f46842da704905ca70cc37",
+          "format": "svg",
+          "bytes": 657
+        },
+        "png": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/bb3fd9ebd3ce366cec54886036572ca301ae2203e0ca4fa4e09150226f2adf9e.png",
+          "sha256": "bb3fd9ebd3ce366cec54886036572ca301ae2203e0ca4fa4e09150226f2adf9e",
+          "format": "png",
+          "bytes": 5073
+        }
+      }
+    },
+    {
+      "id": "knowledge.renovation",
+      "label": "装修库",
+      "category": "knowledge-books",
+      "aliases": [
+        "室内",
+        "装修",
+        "空间",
+        "门店"
+      ],
+      "source": "Leego 知识库 · 硬盘系列",
+      "rights": "project-reuse",
+      "defaultVariant": "app",
+      "variants": {
+        "app": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/509418d45859839be47c87f00b9b134e8f947fbeb8c509c0641a7b0f978633d5.svg",
+          "sha256": "509418d45859839be47c87f00b9b134e8f947fbeb8c509c0641a7b0f978633d5",
+          "format": "svg",
+          "bytes": 2457
+        },
+        "mono": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/059332f6e13b754e4e88776ea91abb74e7a964d6bd183217cb227552f7b557e1.svg",
+          "sha256": "059332f6e13b754e4e88776ea91abb74e7a964d6bd183217cb227552f7b557e1",
+          "format": "svg",
+          "bytes": 796
+        },
+        "white": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/9344c8d58cd8d915d792b7c0cc9d460f8e64cb2cbf22c1de5e615291d28de0ff.svg",
+          "sha256": "9344c8d58cd8d915d792b7c0cc9d460f8e64cb2cbf22c1de5e615291d28de0ff",
+          "format": "svg",
+          "bytes": 793
+        },
+        "png": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/fac54cd449920b6b95573c3e887a0539ce87005d852bc952cf723e83d428f282.png",
+          "sha256": "fac54cd449920b6b95573c3e887a0539ce87005d852bc952cf723e83d428f282",
+          "format": "png",
+          "bytes": 4759
+        }
+      }
+    },
+    {
+      "id": "knowledge.icons",
+      "label": "Icon 库",
+      "category": "knowledge-books",
+      "aliases": [
+        "图标",
+        "icon",
+        "标识",
+        "符号"
+      ],
+      "source": "Leego 知识库 · 硬盘系列",
+      "rights": "project-reuse",
+      "defaultVariant": "app",
+      "variants": {
+        "app": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/096a676d82662e671b47dd7d86c1581e6438514c44ba38447d1ee6c44e75c999.svg",
+          "sha256": "096a676d82662e671b47dd7d86c1581e6438514c44ba38447d1ee6c44e75c999",
+          "format": "svg",
+          "bytes": 2415
+        },
+        "mono": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/fb8c96c2aa1bc1c257ceef87b36fbc23ec41b51eb3602236a45b4d336288addd.svg",
+          "sha256": "fb8c96c2aa1bc1c257ceef87b36fbc23ec41b51eb3602236a45b4d336288addd",
+          "format": "svg",
+          "bytes": 754
+        },
+        "white": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/7d2aab88e222031e8b1c58bf9643dd562f247c0723ba02b36482f3cbd25005c0.svg",
+          "sha256": "7d2aab88e222031e8b1c58bf9643dd562f247c0723ba02b36482f3cbd25005c0",
+          "format": "svg",
+          "bytes": 751
+        },
+        "png": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/bdedbbed1f4c9a472442c85d3eff973da86dbcc5e363dc26efb0c5eb82f2bf46.png",
+          "sha256": "bdedbbed1f4c9a472442c85d3eff973da86dbcc5e363dc26efb0c5eb82f2bf46",
+          "format": "png",
+          "bytes": 5195
+        }
+      }
+    },
+    {
+      "id": "illustration.calendar",
+      "label": "日历",
+      "category": "illustrations",
+      "aliases": [
+        "排期"
+      ],
+      "source": "Leego UI · 经营插图扩展",
+      "rights": "project-reuse",
+      "defaultVariant": "blue",
+      "variants": {
+        "blue": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/28d352709ada830596b657b2ba447b10158227fae3ce6c7cea114163da9029a6.svg",
+          "sha256": "28d352709ada830596b657b2ba447b10158227fae3ce6c7cea114163da9029a6",
+          "format": "svg",
+          "bytes": 1156
+        },
+        "amber": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/4dbd573f2ff7120642b1e0033d53b40a7d369423f1e37de342cd249172e20a46.svg",
+          "sha256": "4dbd573f2ff7120642b1e0033d53b40a7d369423f1e37de342cd249172e20a46",
+          "format": "svg",
+          "bytes": 1156
+        },
+        "mint": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/bc377d26b84c511a9d562015908d459d88cc44e87166ceaca5e4277219d752f0.svg",
+          "sha256": "bc377d26b84c511a9d562015908d459d88cc44e87166ceaca5e4277219d752f0",
+          "format": "svg",
+          "bytes": 1156
+        }
+      },
+      "maskable": false
+    },
+    {
+      "id": "illustration.headset",
+      "label": "客服",
+      "category": "illustrations",
+      "aliases": [
+        "耳麦"
+      ],
+      "source": "Geetimer · 六帧图二矢量源",
+      "rights": "project-reuse",
+      "defaultVariant": "amber",
+      "variants": {
+        "blue": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/7f63039c3ff47722c5dbede7ae7a2568640e3e6374a4c44a38db5a4ac3a4d130.svg",
+          "sha256": "7f63039c3ff47722c5dbede7ae7a2568640e3e6374a4c44a38db5a4ac3a4d130",
+          "format": "svg",
+          "bytes": 1522
+        },
+        "amber": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/ca044eab11cbcfe4ca701a62b5261abef63bfcc234b572ff27528c85a2917978.svg",
+          "sha256": "ca044eab11cbcfe4ca701a62b5261abef63bfcc234b572ff27528c85a2917978",
+          "format": "svg",
+          "bytes": 1522
+        },
+        "mint": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/cc99f946eeeb95c05feaeaef0f6a2875c7c85faebb05eaec852b837d52f0c697.svg",
+          "sha256": "cc99f946eeeb95c05feaeaef0f6a2875c7c85faebb05eaec852b837d52f0c697",
+          "format": "svg",
+          "bytes": 1522
+        }
+      },
+      "maskable": false
+    },
+    {
+      "id": "illustration.layers",
+      "label": "图层",
+      "category": "illustrations",
+      "aliases": [
+        "接入"
+      ],
+      "source": "Geetimer · 六帧图二矢量源",
+      "rights": "project-reuse",
+      "defaultVariant": "blue",
+      "variants": {
+        "blue": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/9c8dbd17891ada6dc3f28a3939c0463d2c6b6c6e4741e3dacce5664a09d70d04.svg",
+          "sha256": "9c8dbd17891ada6dc3f28a3939c0463d2c6b6c6e4741e3dacce5664a09d70d04",
+          "format": "svg",
+          "bytes": 627
+        },
+        "amber": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/9bda555e09da0cb02ea4bcd100848de20e06402fb98c8a99c35a202e51f3da42.svg",
+          "sha256": "9bda555e09da0cb02ea4bcd100848de20e06402fb98c8a99c35a202e51f3da42",
+          "format": "svg",
+          "bytes": 627
+        },
+        "mint": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/98d2bc70935c26339271b0f8e2a9e23f5ced3d84922a0e54336f9c28df91b372.svg",
+          "sha256": "98d2bc70935c26339271b0f8e2a9e23f5ced3d84922a0e54336f9c28df91b372",
+          "format": "svg",
+          "bytes": 627
+        }
+      },
+      "maskable": false
+    },
+    {
+      "id": "illustration.message",
+      "label": "评论",
+      "category": "illustrations",
+      "aliases": [
+        "消息"
+      ],
+      "source": "Geetimer · 六帧图二矢量源",
+      "rights": "project-reuse",
+      "defaultVariant": "amber",
+      "variants": {
+        "blue": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/4a3575a7d09b8b72f15b49cd456c8eb50e245fad73864d0208bb43d6b23f2e81.svg",
+          "sha256": "4a3575a7d09b8b72f15b49cd456c8eb50e245fad73864d0208bb43d6b23f2e81",
+          "format": "svg",
+          "bytes": 838
+        },
+        "amber": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/68e4b012e008f71176c606443c57368233ce122b8a53bd61db25eeb436945705.svg",
+          "sha256": "68e4b012e008f71176c606443c57368233ce122b8a53bd61db25eeb436945705",
+          "format": "svg",
+          "bytes": 838
+        },
+        "mint": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/eea4563b74a682e700674e81f46db8b61e3a7dcd9ec3a91dea31d089caf64dc0.svg",
+          "sha256": "eea4563b74a682e700674e81f46db8b61e3a7dcd9ec3a91dea31d089caf64dc0",
+          "format": "svg",
+          "bytes": 838
+        }
+      },
+      "maskable": false
+    },
+    {
+      "id": "illustration.package",
+      "label": "货源",
+      "category": "illustrations",
+      "aliases": [
+        "物料",
+        "找货"
+      ],
+      "source": "Geetimer · 六帧图二矢量源",
+      "rights": "project-reuse",
+      "defaultVariant": "blue",
+      "variants": {
+        "blue": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/ecb73d6a032a00bd81af3ba96a0f3f5cdece0a8d1a03c55c43a594e213c33033.svg",
+          "sha256": "ecb73d6a032a00bd81af3ba96a0f3f5cdece0a8d1a03c55c43a594e213c33033",
+          "format": "svg",
+          "bytes": 874
+        },
+        "amber": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/314cc464bf325077293d835a8e50a202c2105e14eb15c42f4b7611aae9e2c908.svg",
+          "sha256": "314cc464bf325077293d835a8e50a202c2105e14eb15c42f4b7611aae9e2c908",
+          "format": "svg",
+          "bytes": 874
+        },
+        "mint": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/7eab2437688711bec1720d3002ac461b21e08c1704dd8b7d14b48f9fb32c1cbe.svg",
+          "sha256": "7eab2437688711bec1720d3002ac461b21e08c1704dd8b7d14b48f9fb32c1cbe",
+          "format": "svg",
+          "bytes": 874
+        }
+      },
+      "maskable": false
+    },
+    {
+      "id": "illustration.receipt",
+      "label": "票据",
+      "category": "illustrations",
+      "aliases": [
+        "订单"
+      ],
+      "source": "Leego UI · 经营插图扩展",
+      "rights": "project-reuse",
+      "defaultVariant": "blue",
+      "variants": {
+        "blue": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/b25b25d6beb5f980e07f92346c803fb2d17cc9f4bb51074054108e3ee27fa24b.svg",
+          "sha256": "b25b25d6beb5f980e07f92346c803fb2d17cc9f4bb51074054108e3ee27fa24b",
+          "format": "svg",
+          "bytes": 666
+        },
+        "amber": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/ec63aca58063505ab6c165ca1e778864c73bc5035bc0ab6174b64ca05464e65a.svg",
+          "sha256": "ec63aca58063505ab6c165ca1e778864c73bc5035bc0ab6174b64ca05464e65a",
+          "format": "svg",
+          "bytes": 666
+        },
+        "mint": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/11c77fe34f35f29e9653d9c62d7cef892f7396a9a4a796e5f2882716f88db541.svg",
+          "sha256": "11c77fe34f35f29e9653d9c62d7cef892f7396a9a4a796e5f2882716f88db541",
+          "format": "svg",
+          "bytes": 666
+        }
+      },
+      "maskable": false
+    },
+    {
+      "id": "illustration.search",
+      "label": "搜索",
+      "category": "illustrations",
+      "aliases": [
+        "查询"
+      ],
+      "source": "Leego UI · 经营插图扩展",
+      "rights": "project-reuse",
+      "defaultVariant": "blue",
+      "variants": {
+        "blue": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/8344b8016da736f99b31b01ba50d44815d7a725e26b5c08e5d6b26f8c002f979.svg",
+          "sha256": "8344b8016da736f99b31b01ba50d44815d7a725e26b5c08e5d6b26f8c002f979",
+          "format": "svg",
+          "bytes": 690
+        },
+        "amber": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/a1c3229734f638dbfd8bf8ac46f3b4c0e45c01eaa288acc51a10189a97bd2fbd.svg",
+          "sha256": "a1c3229734f638dbfd8bf8ac46f3b4c0e45c01eaa288acc51a10189a97bd2fbd",
+          "format": "svg",
+          "bytes": 690
+        },
+        "mint": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/1f9ff98db5f75d26f3e593afacf83822335d23112f254b2d893eea89146473a1.svg",
+          "sha256": "1f9ff98db5f75d26f3e593afacf83822335d23112f254b2d893eea89146473a1",
+          "format": "svg",
+          "bytes": 690
+        }
+      },
+      "maskable": false
+    },
+    {
+      "id": "illustration.shield",
+      "label": "防护",
+      "category": "illustrations",
+      "aliases": [
+        "安全"
+      ],
+      "source": "Geetimer · 六帧图二矢量源",
+      "rights": "project-reuse",
+      "defaultVariant": "blue",
+      "variants": {
+        "blue": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/d6a9da65dc19b69e5c11bb3ca64e31e928508e7ad1286f39a4ee116a6d4278f4.svg",
+          "sha256": "d6a9da65dc19b69e5c11bb3ca64e31e928508e7ad1286f39a4ee116a6d4278f4",
+          "format": "svg",
+          "bytes": 692
+        },
+        "amber": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/7763dcef959a8631d44b10d156ad236ebd92fc2511de6ce443bc9d8929b41585.svg",
+          "sha256": "7763dcef959a8631d44b10d156ad236ebd92fc2511de6ce443bc9d8929b41585",
+          "format": "svg",
+          "bytes": 692
+        },
+        "mint": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/4dc27f6d9924cf108c3e53810edd1eaa2671b650224a36ba1ac603adc6498988.svg",
+          "sha256": "4dc27f6d9924cf108c3e53810edd1eaa2671b650224a36ba1ac603adc6498988",
+          "format": "svg",
+          "bytes": 692
+        }
+      },
+      "maskable": false
+    },
+    {
+      "id": "illustration.shop",
+      "label": "门店",
+      "category": "illustrations",
+      "aliases": [
+        "商铺"
+      ],
+      "source": "Leego UI · 经营插图扩展",
+      "rights": "project-reuse",
+      "defaultVariant": "blue",
+      "variants": {
+        "blue": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/8b8a18c890e688366542caf96857f473712dc523e6b7abf82528b7a026bf2b1b.svg",
+          "sha256": "8b8a18c890e688366542caf96857f473712dc523e6b7abf82528b7a026bf2b1b",
+          "format": "svg",
+          "bytes": 895
+        },
+        "amber": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/873b97dcaf7d7242bbe6a166e718c8c82f89ee1627f401854811b3c361a67c4e.svg",
+          "sha256": "873b97dcaf7d7242bbe6a166e718c8c82f89ee1627f401854811b3c361a67c4e",
+          "format": "svg",
+          "bytes": 895
+        },
+        "mint": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/7dfed03cbd53197c3d4de37878300d5c76c3f57b4fac93ac2a6d3dbe5a6c5f5c.svg",
+          "sha256": "7dfed03cbd53197c3d4de37878300d5c76c3f57b4fac93ac2a6d3dbe5a6c5f5c",
+          "format": "svg",
+          "bytes": 895
+        }
+      },
+      "maskable": false
+    },
+    {
+      "id": "illustration.table",
+      "label": "汇总表",
+      "category": "illustrations",
+      "aliases": [
+        "理数据"
+      ],
+      "source": "Geetimer · 六帧图二矢量源",
+      "rights": "project-reuse",
+      "defaultVariant": "mint",
+      "variants": {
+        "blue": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/84e4a22a2ee9eb7cecc51d9644fa24d65813a0b04ef432595eceb3c0f30eced8.svg",
+          "sha256": "84e4a22a2ee9eb7cecc51d9644fa24d65813a0b04ef432595eceb3c0f30eced8",
+          "format": "svg",
+          "bytes": 811
+        },
+        "amber": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/c552eb14b4e52ef5667488618dc5c95990e52bc3c0fa0ba6e76a1e650fbbdede.svg",
+          "sha256": "c552eb14b4e52ef5667488618dc5c95990e52bc3c0fa0ba6e76a1e650fbbdede",
+          "format": "svg",
+          "bytes": 811
+        },
+        "mint": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/d331eb19117591cffa0312b748838a0d7de0bd5fe672bb5bccd3a074df265571.svg",
+          "sha256": "d331eb19117591cffa0312b748838a0d7de0bd5fe672bb5bccd3a074df265571",
+          "format": "svg",
+          "bytes": 811
+        }
+      },
+      "maskable": false
+    },
+    {
+      "id": "illustration.tag",
+      "label": "报价",
+      "category": "illustrations",
+      "aliases": [
+        "比价"
+      ],
+      "source": "Geetimer · 六帧图二矢量源",
+      "rights": "project-reuse",
+      "defaultVariant": "amber",
+      "variants": {
+        "blue": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/38c1ce4c7889aab62b8d25b86c64ec03f7d1cd58b69753e932471e2356f97ce3.svg",
+          "sha256": "38c1ce4c7889aab62b8d25b86c64ec03f7d1cd58b69753e932471e2356f97ce3",
+          "format": "svg",
+          "bytes": 863
+        },
+        "amber": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/fb5d522ec853f85bfb3283bd1f29455b752f1f6053b47ea046ba352fe23e5689.svg",
+          "sha256": "fb5d522ec853f85bfb3283bd1f29455b752f1f6053b47ea046ba352fe23e5689",
+          "format": "svg",
+          "bytes": 863
+        },
+        "mint": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/4433aaa1709a9a5c260845b65fe8a55a2e0d1fb12ac8b35f5f0a22eb2b60f923.svg",
+          "sha256": "4433aaa1709a9a5c260845b65fe8a55a2e0d1fb12ac8b35f5f0a22eb2b60f923",
+          "format": "svg",
+          "bytes": 863
+        }
+      },
+      "maskable": false
+    },
+    {
+      "id": "illustration.trend",
+      "label": "趋势",
+      "category": "illustrations",
+      "aliases": [
+        "增长"
+      ],
+      "source": "Leego UI · 经营插图扩展",
+      "rights": "project-reuse",
+      "defaultVariant": "blue",
+      "variants": {
+        "blue": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/5ee0770ac78a1c5ef23fc59951ba6eca834cdf588c37a931a37a835099558ac5.svg",
+          "sha256": "5ee0770ac78a1c5ef23fc59951ba6eca834cdf588c37a931a37a835099558ac5",
+          "format": "svg",
+          "bytes": 740
+        },
+        "amber": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/e41d2333f8e115c5560736a294981094f44d5c6b6a25322d4bc2a88ca1dece4f.svg",
+          "sha256": "e41d2333f8e115c5560736a294981094f44d5c6b6a25322d4bc2a88ca1dece4f",
+          "format": "svg",
+          "bytes": 740
+        },
+        "mint": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/508647ba107cb8ad3149f219b5028e0d339ccf084d59237d68994c2322b35513.svg",
+          "sha256": "508647ba107cb8ad3149f219b5028e0d339ccf084d59237d68994c2322b35513",
+          "format": "svg",
+          "bytes": 740
+        }
+      },
+      "maskable": false
+    },
+    {
+      "id": "ui.customer-headset",
+      "label": "客服耳麦",
+      "category": "ui-navigation",
+      "aliases": [
+        "客服",
+        "headset",
+        "耳麦"
+      ],
+      "source": "Leego Director · 11",
+      "rights": "project-reuse",
+      "defaultVariant": "outline",
+      "variants": {
+        "outline": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/8cbd35339f20d42eb49b5f9fde2257a28b98bbcd59164b2922fb8d1a782f2741.svg",
+          "sha256": "8cbd35339f20d42eb49b5f9fde2257a28b98bbcd59164b2922fb8d1a782f2741",
+          "format": "svg",
+          "bytes": 363
+        },
+        "solid": {
+          "url": "/skills/leego-design-ui/site/icon-api/v1/assets/44f9b12edfe34327dd6066e1eaab1a944953f93c6aa93070d20c476c6d8d08c2.svg",
+          "sha256": "44f9b12edfe34327dd6066e1eaab1a944953f93c6aa93070d20c476c6d8d08c2",
+          "format": "svg",
+          "bytes": 400
+        }
+      },
+      "maskable": true
     }
   ]
 }

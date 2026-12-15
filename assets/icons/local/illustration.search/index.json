@@ -1,0 +1,27 @@
+{
+  "id": "illustration.search",
+  "label": "搜索",
+  "aliases": [
+    "查询"
+  ],
+  "source": "Leego UI · 经营插图扩展",
+  "rights": "project-reuse",
+  "defaultVariant": "blue",
+  "variants": {
+    "blue": {
+      "file": "blue.svg",
+      "format": "svg",
+      "sha256": "8344b8016da736f99b31b01ba50d44815d7a725e26b5c08e5d6b26f8c002f979"
+    },
+    "amber": {
+      "file": "amber.svg",
+      "format": "svg",
+      "sha256": "a1c3229734f638dbfd8bf8ac46f3b4c0e45c01eaa288acc51a10189a97bd2fbd"
+    },
+    "mint": {
+      "file": "mint.svg",
+      "format": "svg",
+      "sha256": "1f9ff98db5f75d26f3e593afacf83822335d23112f254b2d893eea89146473a1"
+    }
+  }
+}

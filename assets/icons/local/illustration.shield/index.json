@@ -1,0 +1,27 @@
+{
+  "id": "illustration.shield",
+  "label": "防护",
+  "aliases": [
+    "安全"
+  ],
+  "source": "Geetimer · 六帧图二矢量源",
+  "rights": "project-reuse",
+  "defaultVariant": "blue",
+  "variants": {
+    "blue": {
+      "file": "blue.svg",
+      "format": "svg",
+      "sha256": "d6a9da65dc19b69e5c11bb3ca64e31e928508e7ad1286f39a4ee116a6d4278f4"
+    },
+    "amber": {
+      "file": "amber.svg",
+      "format": "svg",
+      "sha256": "7763dcef959a8631d44b10d156ad236ebd92fc2511de6ce443bc9d8929b41585"
+    },
+    "mint": {
+      "file": "mint.svg",
+      "format": "svg",
+      "sha256": "4dc27f6d9924cf108c3e53810edd1eaa2671b650224a36ba1ac603adc6498988"
+    }
+  }
+}

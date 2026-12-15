@@ -22,8 +22,8 @@ export type TemplatePattern = {
 export const templatePatternCatalog = {
   "standard": "leego-design-ui",
   "version": "2.29.1",
-  "count": 25,
-  "updated": "2026-08-30",
+  "count": 26,
+  "updated": "2026-12-14",
   "platforms": [
     "web",
     "mobile",
@@ -31,6 +31,49 @@ export const templatePatternCatalog = {
     "website"
   ],
   "patterns": [
+    {
+      "id": "geetimer-third-pane",
+      "title": "第三屏与 Tab",
+      "platforms": [
+        "web"
+      ],
+      "goal": "在对话旁查看业务资料。外侧切业务，固定区选范围，正文切视图。",
+      "sourceSystems": [
+        "GeeTimer V61",
+        "小葫芦"
+      ],
+      "applicability": [
+        "Bot 对话、仓库及看板"
+      ],
+      "structure": [
+        "右轨 44px，按钮 38×40，图标 18，选中底 30×30。",
+        "标题区 60px，左右 14px。日期、筛选、仓库范围固定。",
+        "正文间距 16px。业务 Tab 随内容滚动，轨道内边距、间距均为 3px，按钮至少 32px。"
+      ],
+      "requiredData": [
+        "账号、权限、Bot、会话、业务 ID、范围及查询条件"
+      ],
+      "interactions": [
+        "切换仓库分别记住业务 Tab。收起、放大、切主题保留草稿与阅读位置。",
+        "范围选中用浅紫底紫字，业务视图选中用 #6844F5 白字。"
+      ],
+      "responsiveRules": [
+        "普通宽 400px，视口 ≥1600px 时 460px。放大至 66vw，最多 900px。",
+        "≤760px 覆盖会话，始终给右轨留 44px。"
+      ],
+      "requiredStates": [
+        "正常、加载、空数据、过期、撤权"
+      ],
+      "antiPatterns": [
+        "不得把范围、业务视图、外侧入口画成同一套按钮。",
+        "在固定顶部下重复展示英文眉题、大标题和页面用途介绍。"
+      ],
+      "acceptance": [
+        "键盘左右切换。滚动后固定区不动，关闭重开保留查询和位置。",
+        "加载只占正文，撤权清除受限内容。",
+        "首屏直接进入状态、筛选、任务或简易可视化，不出现重复介绍层。"
+      ]
+    },
     {
       "id": "action-command-dashboard",
       "title": "行动优先管理驾驶舱",

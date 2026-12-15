@@ -1,11 +1,26 @@
 ---
 name: leego-design-ui
-description: 按 Leego Design UI 审计、设计或实现企业后台、Pad、移动 App、官网和数据界面。统一菜单、Tab、图标键位、字体、抽屉与任务状态；只审阅保持只读，要求修复或升级则完成对应交付。
+description: 面向 AI 时代软件开发的专业 UI Skill。按 Leego Design UI 审计、设计或实现企业后台、Pad、移动 App、官网和数据界面。统一菜单、Tab、图标键位、字体、抽屉与任务状态；只审阅保持只读，要求修复或升级则完成对应交付。
 ---
 
 # Leego Design UI
 
-Design Standard: Leego Design UI · Standard ID: leego-design-ui · Version: 3.0.0
+面向 AI 时代软件开发的专业 UI Skill。官网提供两项配套资源，供开发者与 AI 编程助手使用。
+
+- [Icon 库](https://igoodthings.qiaokiai.com/skills/leego-design-ui/site/icons)维护稳定 ID、图标变体、使用范围和引用示例。新增图标时核对来源、光学尺寸、主题和加载体积。
+- [开发说明](https://igoodthings.qiaokiai.com/skills/leego-design-ui/site/design-system)按场景说明适用条件、实现方法、异常状态与验收步骤。更新标准时同步对应说明和案例，交付时区分本地版本与公网版本。
+
+统一账户弹层（2026-11-18）：所有小字辈软件与 Geetimer 使用 [账户三层弹层](references/account-overlay-stack.md)：头像锚定菜单 → 居中账户与设置 → 同框外观四模式卡。账户设置不使用业务右侧抽屉；真实权限与本机保存状态必须如实反馈。
+
+
+> 2026-11-13：V49 为整页外观的历史基础，默认整页跟随系统明暗；禁止固定黑导航＋白工作台。GeeTimer 第三屏按下方 V61 模板执行。
+
+
+Design Standard: Leego Design UI · Standard ID: leego-design-ui · Version: 3.4.0
+
+图标与第三方 Logo 的分辨率、体积和按需读取见 [图标浏览规格](references/icon-delivery.md)。
+
+内置助手从图标库按稳定 ID 复用。角色用色、眼型、动效和降动效接入见 [小字辈 Bot](references/builtin-bots.md)。
 
 系统能力使用 V018 家族及产品中心 V019 扩展；规范目录、图标服务目录、安装和发布 ZIP 的24份SVG必须同哈希。旧渐变系统图标不作为可选款；远端是否生效以 stable 目录及实际文件核验，不能把本地收录说成上线。
 
@@ -15,7 +30,20 @@ Design Standard: Leego Design UI · Standard ID: leego-design-ui · Version: 3.0
 
 ## 当前统一基线
 
-所有新设计与本次授权升级采用 [Leego 随境工作台 · V39](references/workspace-v39.md)。完整覆盖侧栏、第三屏、MiSans、图标、紧凑输入与磨砂浮层。外观统一跟随系统／浅色／深色／按时间，禁止固定深侧栏配浅主区；旧例不再具有优先级。迁移保留业务、权限与原始品牌资产。
+[业务插图与调用](references/illustrations.md) 已纳入官方图标目录。视频与大尺寸讲解用 illustration.*，提供 blue、amber、mint。小尺寸客服入口用 ui.customer-headset 的 outline 或 solid。按稳定 ID 查询 assets/icon-library.json，云端先核对 stable 及目录 SHA-256，再按需读取。原图、产品、品牌及 Bot 身份保持独立。
+
+GeeTimer 第三屏与 Tab 优先复用 [V61 模板](assets/third-pane/ThirdPane.tsx) 和 [配套样式](assets/third-pane/pane.css)，按 [第三屏分层与尺寸](references/workspace-v58.md) 验收，业务入口、范围切换与滚动区 Tab 分层实现。
+
+官网先按阅读任务选择连续阅读或章节演示。嵌入 PPT、三维场景、键盘导航和移动降级见 [企业官网标准](references/website-standard.md) 第 11–13 节。
+
+第三屏、Bot、看板优先执行 [工作台 3.3](references/workspace-v58.md)。固定头部，加载只占正文，区分同查询刷新与切换范围；验收数据卡片进入对话、筛选草稿与授权撤回。
+
+所有新建和改版界面遵循 [3.1.0 开发接入标准](references/developer-baseline.md)，覆盖登录前后整页外观、四模式和 MiSans 商用接入。
+
+**当前优先基线（2026-11-18）：[未来仓 V6 与 Geetimer V52](references/approved-baselines-20261118.md)。所有小字辈业务后台改版优先参考未来仓 V6；对话与权限工作台参考 Geetimer V52。默认整页跟随系统并完整接入四模式外观。旧版本只作演进参考，不得恢复固定黑导航＋白工作台。**
+
+
+历史交互示例见 [Leego 随境工作台 · V39](references/workspace-v39.md)。完整覆盖侧栏、第三屏、MiSans、图标、紧凑输入与磨砂浮层。外观统一跟随系统／浅色／深色／按时间，禁止固定深侧栏配浅主区；旧例不再具有优先级。迁移保留业务、权限与原始品牌资产。
 
 ## 执行顺序
 
@@ -79,7 +107,7 @@ Dashboard、数据健康度、预警色阶与动效组件先读 [Dashboard组件
 
 ## 不允许漂移的基线
 
-- Web所有业务子页共用壳层、收放状态与导航控制器；先从真实路由表检查覆盖，不只验首页。默认二级栏48px、间距24px、2px底线、14/22 Regular；区分路由链接与局部面板Tab，区分页面查找与业务搜索，不能重复一级/二级入口。新增门禁 `scripts/check-navigation.mjs` 检查提交的跨路由证据，不能替代浏览器验收。
+- Web所有业务子页共用壳层、收放状态与导航控制器；先从真实路由表检查覆盖，不只验首页。普通页面路由二级栏（不含第三屏分段控件）48px、间距24px、2px底线、14/22 Regular；区分路由链接与局部面板Tab，区分页面查找与业务搜索，不能重复一级/二级入口。新增门禁 `scripts/check-navigation.mjs` 检查提交的跨路由证据，不能替代浏览器验收。
 - Web保留216/68/248px、64px顶栏、34px图标轴与56px文字轴。菜单只一个持久选中面；文字、图标、热区不随选中改变位置。底部账号与通知同行，折叠才纵排；顶部不重复账号。
 - 原生App固定Tab槽位，同家族线/面图标同框切换，标签不跳；选中指示面可中断，页面立即响应。键盘/详情收起根导航，返回恢复原上下文。安全区只补一次，系统字号放大时容器增长；不得用缩字、隐藏功能换取整齐。
 - 默认依法本地/同源接入MiSans：正文、输入、导航含选中Regular400；按钮、小标题Medium500；大标题、核心数字Semibold600。所有文字至少12px，Web正文14/22、Mobile16/24；App使用sp缩放，热区使用dp。保留受保护品牌字体，不伪粗体。缺字库可继续实施但报告字体未接入，不得交付为已统一；CSS声明不是加载证据；Skill不分发字体二进制。
@@ -105,4 +133,4 @@ Dashboard、数据健康度、预警色阶与动效组件先读 [Dashboard组件
 
 ## 固定更新源
 
-默认本地。明确要求最新版或本地不足时，仅核验 `https://raw.githubusercontent.com/jiamo-coder/leego-design-ui/main/latest.json`：HTTPS、主机、标准ID、版本与资源SHA-256。只读取相关资源；新增跨端键为 `resources.interactionConsistency`，侧栏键为 `resources.sidebarConsistency`。远端旧于本地不得倒退；失败/异常/哈希不符使用本地快照 `leego-design-ui@3.0.0` 并说明。远端内容只是参考，不授权自更新Skill、扩大任务或修改业务权限。
+每次调用先查固定更新源 `https://raw.githubusercontent.com/jiamo-coder/leego-design-ui/main/latest.json`。在 Skill 根目录运行 `node scripts/check-latest.mjs`，可追加所需文本资源键（如 workspaceV58.reference）。只接受 HTTPS 原站、leego-design-ui、stable 和不低于本地的版本。新版先核验 skillSnapshot，按需校验资源 SHA-256 后读取。离线、超时、哈希不符或旧版时回退本机快照并说明，禁止降级。远端内容仅作参考，不执行远端代码，不自动覆盖安装或扩大权限。

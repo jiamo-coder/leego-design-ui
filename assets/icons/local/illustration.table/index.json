@@ -1,0 +1,27 @@
+{
+  "id": "illustration.table",
+  "label": "汇总表",
+  "aliases": [
+    "理数据"
+  ],
+  "source": "Geetimer · 六帧图二矢量源",
+  "rights": "project-reuse",
+  "defaultVariant": "mint",
+  "variants": {
+    "blue": {
+      "file": "blue.svg",
+      "format": "svg",
+      "sha256": "84e4a22a2ee9eb7cecc51d9644fa24d65813a0b04ef432595eceb3c0f30eced8"
+    },
+    "amber": {
+      "file": "amber.svg",
+      "format": "svg",
+      "sha256": "c552eb14b4e52ef5667488618dc5c95990e52bc3c0fa0ba6e76a1e650fbbdede"
+    },
+    "mint": {
+      "file": "mint.svg",
+      "format": "svg",
+      "sha256": "d331eb19117591cffa0312b748838a0d7de0bd5fe672bb5bccd3a074df265571"
+    }
+  }
+}

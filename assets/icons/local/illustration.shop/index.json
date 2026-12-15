@@ -1,0 +1,27 @@
+{
+  "id": "illustration.shop",
+  "label": "门店",
+  "aliases": [
+    "商铺"
+  ],
+  "source": "Leego UI · 经营插图扩展",
+  "rights": "project-reuse",
+  "defaultVariant": "blue",
+  "variants": {
+    "blue": {
+      "file": "blue.svg",
+      "format": "svg",
+      "sha256": "8b8a18c890e688366542caf96857f473712dc523e6b7abf82528b7a026bf2b1b"
+    },
+    "amber": {
+      "file": "amber.svg",
+      "format": "svg",
+      "sha256": "873b97dcaf7d7242bbe6a166e718c8c82f89ee1627f401854811b3c361a67c4e"
+    },
+    "mint": {
+      "file": "mint.svg",
+      "format": "svg",
+      "sha256": "7dfed03cbd53197c3d4de37878300d5c76c3f57b4fac93ac2a6d3dbe5a6c5f5c"
+    }
+  }
+}

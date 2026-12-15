@@ -1,0 +1,28 @@
+{
+  "id": "illustration.package",
+  "label": "货源",
+  "aliases": [
+    "物料",
+    "找货"
+  ],
+  "source": "Geetimer · 六帧图二矢量源",
+  "rights": "project-reuse",
+  "defaultVariant": "blue",
+  "variants": {
+    "blue": {
+      "file": "blue.svg",
+      "format": "svg",
+      "sha256": "ecb73d6a032a00bd81af3ba96a0f3f5cdece0a8d1a03c55c43a594e213c33033"
+    },
+    "amber": {
+      "file": "amber.svg",
+      "format": "svg",
+      "sha256": "314cc464bf325077293d835a8e50a202c2105e14eb15c42f4b7611aae9e2c908"
+    },
+    "mint": {
+      "file": "mint.svg",
+      "format": "svg",
+      "sha256": "7eab2437688711bec1720d3002ac461b21e08c1704dd8b7d14b48f9fb32c1cbe"
+    }
+  }
+}

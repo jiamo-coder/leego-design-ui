@@ -1,0 +1,24 @@
+{
+  "id": "ui.customer-headset",
+  "label": "客服耳麦",
+  "source": "Leego Director · 11",
+  "aliases": [
+    "客服",
+    "headset",
+    "耳麦"
+  ],
+  "rights": "project-reuse",
+  "defaultVariant": "outline",
+  "variants": {
+    "outline": {
+      "file": "outline.svg",
+      "sha256": "8cbd35339f20d42eb49b5f9fde2257a28b98bbcd59164b2922fb8d1a782f2741",
+      "format": "svg"
+    },
+    "solid": {
+      "file": "solid.svg",
+      "sha256": "44f9b12edfe34327dd6066e1eaab1a944953f93c6aa93070d20c476c6d8d08c2",
+      "format": "svg"
+    }
+  }
+}

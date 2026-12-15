@@ -1,8 +1,8 @@
 {
   "id": "geetimer-workspace-v39",
   "approved": "2026-11-08",
-  "sourceUrl": "http://127.0.0.1:4442/?v=39#/pages/chat/index",
-  "sourceRoot": "/Users/mac/Documents/Geetimer-V39-preview",
+  "sourceUrl": "V39 chat preview",
+  "sourceRoot": "Geetimer-V39-preview",
   "scope": "UI design approval; not production or business acceptance",
   "files": [
     {

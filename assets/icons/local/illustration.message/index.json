@@ -1,0 +1,27 @@
+{
+  "id": "illustration.message",
+  "label": "评论",
+  "aliases": [
+    "消息"
+  ],
+  "source": "Geetimer · 六帧图二矢量源",
+  "rights": "project-reuse",
+  "defaultVariant": "amber",
+  "variants": {
+    "blue": {
+      "file": "blue.svg",
+      "format": "svg",
+      "sha256": "4a3575a7d09b8b72f15b49cd456c8eb50e245fad73864d0208bb43d6b23f2e81"
+    },
+    "amber": {
+      "file": "amber.svg",
+      "format": "svg",
+      "sha256": "68e4b012e008f71176c606443c57368233ce122b8a53bd61db25eeb436945705"
+    },
+    "mint": {
+      "file": "mint.svg",
+      "format": "svg",
+      "sha256": "eea4563b74a682e700674e81f46db8b61e3a7dcd9ec3a91dea31d089caf64dc0"
+    }
+  }
+}
