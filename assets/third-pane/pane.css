@@ -26,30 +26,47 @@
 .gt-pane>header b{font-size:14px;font-weight:600}
 .gt-pane small{display:block;font-size:12px;color:var(--sub);margin-top:3px}
 .gt-pane>header button,.gt-period>button{width:36px;height:36px;border-radius:8px;flex:none}
-.gt-pane button[aria-pressed=true],.gt-fixed .gt-tabs button[aria-selected=true]{color:var(--violet);background:var(--soft)}
+.gt-pane button[aria-pressed=true]{color:var(--violet);background:var(--soft)}
 .gt-fixed{margin:0 16px;flex:none;display:grid;gap:8px;padding-bottom:12px;border-bottom:1px solid var(--edge);min-width:0;grid-template-columns:minmax(0,1fr)}
 .gt-period,.gt-period>div{display:flex;align-items:center;justify-content:space-between}
-.gt-period>div{background:var(--side);border-radius:24px;padding:4px;overflow:auto;flex:1;max-width:300px}
-.gt-period>div button{min-width:max-content;flex:1;min-height:28px;border-radius:18px;padding:0 3px}
+.gt-period>div{background:var(--side);border-radius:24px;padding:3px;overflow:auto;min-width:0}
+.gt-period>div button{flex:none;height:27px;font-weight:500;border-radius:30px;padding:0 6px;white-space:nowrap}
 .gt-tabs{display:flex;gap:3px;background:var(--side);padding:3px;border-radius:10px;overflow:auto}
-.gt-fixed .gt-tabs{background:transparent;padding:0}
+
 .gt-tabs button{flex:1;min-height:32px;padding:6px;border-radius:8px;white-space:nowrap}
-.gt-fixed .gt-tabs button[aria-selected=true]{font-weight:600}
-.gt-body .gt-tabs button[aria-selected=true],.gt-period>div button[aria-pressed=true]{background:#6844f5;color:white}
+.gt-fixed .gt-tabs{background:transparent;padding:0;gap:24px;border-radius:0;border-bottom:1px solid var(--edge);scrollbar-width:none}
+.gt-fixed .gt-tabs button{flex:none;padding:0;height:48px;font-size:14px;border-bottom:2px solid transparent;border-radius:0}
+.gt-fixed .gt-tabs button[aria-selected=true]{border-bottom-color:currentColor;color:var(--violet)}
+.gt-fixed .gt-tabs[aria-label="仓库范围"]{gap:8px}
+.gt-fixed .gt-tabs[aria-label="仓库范围"] button{height:auto;padding:8px 12px;font-size:12px}
+.gt-fixed .gt-tabs[aria-label="仓库范围"] button[aria-selected=true]{font-weight:600}
+.gt-period>div button[aria-label]{width:28px;height:30px;padding:0}
+.gt-period>div svg{width:14px;height:14px}
+.gt-period>button{width:38px}
+.gt-period>button[data-active=true]{color:var(--violet)}
+.gt-demo button:disabled{opacity:.35;cursor:default}
+.gt-period>div button[aria-pressed=true]{background:#6643ef;color:white}
+.gt-body .gt-tabs button[aria-selected=true]{background:#6844f5;color:white}
 .gt-body{flex:1;min-height:0;padding:12px 16px 24px;overflow:auto;overscroll-behavior:contain;overflow-anchor:none}
 .gt-body p,.gt-body article span{color:var(--sub)}
 .gt-body article{padding:16px;background:var(--side);border:1px solid var(--edge);border-radius:16px}
 .gt-body article strong{display:block;font-size:22px;margin-top:6px}
 .gt-body h3{font-size:14px;margin:18px 0 10px}
 .gt-row{display:flex;justify-content:space-between;border-bottom:1px solid var(--edge);padding:14px 2px}
-.gt-pane dialog{margin:auto;background:var(--paper);color:var(--ink);width:min(320px,94vw);padding:18px;border:1px solid var(--edge);border-radius:14px}
-.gt-pane dialog::backdrop{background:#15122240}
+.gt-pane dialog{inset:auto;position:fixed;margin:0;background:var(--paper);color:var(--ink);padding:0;border:1px solid var(--edge);border-radius:16px;overflow:auto;overscroll-behavior:contain;box-shadow:0 12px 42px #28203e29}
+.gt-pane dialog::backdrop{background:#1d16301a}
 .gt-pane dialog button{min-height:40px;width:33%}
-.gt-pane dialog button:last-child{color:var(--violet)}
+.gt-pane dialog form{display:grid;padding:15px;gap:10px;grid-template-columns:minmax(0,1fr)}
+.gt-pane dialog label{display:grid;align-items:center;grid-template-columns:55px minmax(0,1fr);gap:8px}
+.gt-pane dialog input{border:1px solid var(--edge);background:var(--paper);border-radius:8px;padding:8px;min-width:0}
+.gt-pane dialog button[type=button]+button:not([type]){color:var(--violet);font-weight:600}
+.gt-pane .gt-quick{display:flex;overflow:auto}
+.gt-pane .gt-quick button{flex:auto;min-width:max-content;min-height:30px;border-radius:18px;padding:0 5px}
+body:has(.gt-pane dialog[open]){overflow:hidden}
 .gt-center{height:100%;display:grid;place-items:center}
 .gt-body:has(.gt-center){padding:0}
 .gt-wave{width:44px;height:30px;display:flex;align-items:center;justify-content:space-between}
-.gt-wave i{background:#7048f5;border-radius:10px;width:4px;animation:gt-wave 1.32s linear infinite}
+.gt-wave i{background:#7048f5;border-radius:10px;width:9.1%;animation:gt-wave 1.32s linear infinite}
 @keyframes gt-wave{0%,100%{height:100%}8.333%,91.667%{height:75%}16.667%,83.333%{height:49%}25%,75%{height:36%}33.333%,66.667%{height:27%}41.667%,58.333%{height:22%}50%{height:20%}}
 @media(prefers-reduced-motion:reduce){.gt-wave i{animation-play-state:paused}}
 @media(min-width:1600px){.gt-demo[data-wide=false]{--pane:460px}}

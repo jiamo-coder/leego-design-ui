@@ -13,10 +13,10 @@ description: 面向 AI 时代软件开发的专业 UI Skill。按 Leego Design U
 统一账户弹层（2026-11-18）：所有小字辈软件与 Geetimer 使用 [账户三层弹层](references/account-overlay-stack.md)：头像锚定菜单 → 居中账户与设置 → 同框外观四模式卡。账户设置不使用业务右侧抽屉；真实权限与本机保存状态必须如实反馈。
 
 
-> 2026-11-13：V49 为整页外观的历史基础，默认整页跟随系统明暗；禁止固定黑导航＋白工作台。GeeTimer 第三屏按下方 V61 模板执行。
+> 2026-11-13：V49 为整页外观的历史基础，默认整页跟随系统明暗；禁止固定黑导航＋白工作台。GeeTimer 第三屏按下方 3.5 模板执行。
 
 
-Design Standard: Leego Design UI · Standard ID: leego-design-ui · Version: 3.4.0
+Design Standard: Leego Design UI · Standard ID: leego-design-ui · Version: 3.5.0
 
 图标与第三方 Logo 的分辨率、体积和按需读取见 [图标浏览规格](references/icon-delivery.md)。
 
@@ -32,11 +32,11 @@ Design Standard: Leego Design UI · Standard ID: leego-design-ui · Version: 3.4
 
 [业务插图与调用](references/illustrations.md) 已纳入官方图标目录。视频与大尺寸讲解用 illustration.*，提供 blue、amber、mint。小尺寸客服入口用 ui.customer-headset 的 outline 或 solid。按稳定 ID 查询 assets/icon-library.json，云端先核对 stable 及目录 SHA-256，再按需读取。原图、产品、品牌及 Bot 身份保持独立。
 
-GeeTimer 第三屏与 Tab 优先复用 [V61 模板](assets/third-pane/ThirdPane.tsx) 和 [配套样式](assets/third-pane/pane.css)，按 [第三屏分层与尺寸](references/workspace-v58.md) 验收，业务入口、范围切换与滚动区 Tab 分层实现。
+涉及第三屏、Tab、日期、筛选或 Loading，先读 [GeeTimer 线上基线](references/workspace-v58.md)，直接复用 [第三屏模板](assets/third-pane/ThirdPane.tsx) 和 [样式](assets/third-pane/pane.css)。有网络时运行 `node scripts/check-latest.mjs thirdPane.reference thirdPane.component thirdPane.styles`。先区分固定业务导航、正文分析维度、快照和区间查询。禁止自行重画 Tab、替换波形或显示虚假日期。按文末检查表实测并交代页面、状态、偏差及原因。
 
 官网先按阅读任务选择连续阅读或章节演示。嵌入 PPT、三维场景、键盘导航和移动降级见 [企业官网标准](references/website-standard.md) 第 11–13 节。
 
-第三屏、Bot、看板优先执行 [工作台 3.3](references/workspace-v58.md)。固定头部，加载只占正文，区分同查询刷新与切换范围；验收数据卡片进入对话、筛选草稿与授权撤回。
+第三屏、Bot、看板优先执行 [工作台 3.5](references/workspace-v58.md)。固定头部，加载只占正文，区分同查询刷新与切换范围；验收数据卡片进入对话、筛选草稿与授权撤回。
 
 所有新建和改版界面遵循 [3.1.0 开发接入标准](references/developer-baseline.md)，覆盖登录前后整页外观、四模式和 MiSans 商用接入。
 
