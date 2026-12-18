@@ -1,0 +1,621 @@
+{
+  "source": "Leego UI 3.6.2 · V63",
+  "sha256": "f6b8913c6872f664a81781253c46fd7f600c7223919b2622571009085b5e597e",
+  "cases": {
+    "340": [
+      {
+        "name": "标题",
+        "from": "header b",
+        "properties": [
+          "fontFamily",
+          "fontSize",
+          "fontWeight",
+          "lineHeight"
+        ],
+        "expected": [
+          {
+            "fontFamily": "MiSans, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "500",
+            "lineHeight": "20px"
+          }
+        ]
+      },
+      {
+        "name": "副标题",
+        "from": "header small",
+        "properties": [
+          "fontFamily",
+          "fontSize",
+          "fontWeight",
+          "lineHeight"
+        ],
+        "expected": [
+          {
+            "fontFamily": "MiSans, sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "400",
+            "lineHeight": "15px"
+          }
+        ]
+      },
+      {
+        "name": "日期栏",
+        "from": ".gt-period",
+        "properties": [
+          "columnGap",
+          "padding",
+          "height"
+        ],
+        "expected": [
+          {
+            "columnGap": "8px",
+            "padding": "6px 16px",
+            "height": "48px"
+          }
+        ]
+      },
+      {
+        "name": "日期选项",
+        "from": ".gt-period button[aria-pressed=true]",
+        "properties": [
+          "fontFamily",
+          "fontSize",
+          "fontWeight",
+          "lineHeight",
+          "height",
+          "padding",
+          "borderRadius",
+          "backgroundColor",
+          "color"
+        ],
+        "expected": [
+          {
+            "fontFamily": "MiSans, sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "500",
+            "lineHeight": "14.4px",
+            "height": "27px",
+            "padding": "0px 6px",
+            "borderRadius": "30px",
+            "backgroundColor": "rgb(102, 67, 239)",
+            "color": "rgb(255, 255, 255)"
+          }
+        ]
+      },
+      {
+        "name": "筛选按钮",
+        "from": ".gt-period>button",
+        "properties": [
+          "height",
+          "padding",
+          "borderRadius",
+          "width"
+        ],
+        "expected": [
+          {
+            "height": "27px",
+            "padding": "0px",
+            "borderRadius": "14px",
+            "width": "38px"
+          }
+        ]
+      },
+      {
+        "name": "筛选面板",
+        "from": "dialog form",
+        "properties": [
+          "rowGap",
+          "padding"
+        ],
+        "expected": [
+          {
+            "rowGap": "10px",
+            "padding": "15px"
+          }
+        ]
+      },
+      {
+        "name": "查询和门店",
+        "from": ".gt-scope [role=combobox]",
+        "properties": [
+          "fontFamily",
+          "fontSize",
+          "fontWeight",
+          "lineHeight",
+          "height",
+          "padding",
+          "borderRadius"
+        ],
+        "expected": [
+          {
+            "fontFamily": "MiSans, system-ui, sans-serif",
+            "fontSize": "13px",
+            "fontWeight": "500",
+            "lineHeight": "18.2px",
+            "height": "34px",
+            "padding": "6px 10px",
+            "borderRadius": "9px"
+          },
+          {
+            "fontFamily": "MiSans, system-ui, sans-serif",
+            "fontSize": "13px",
+            "fontWeight": "500",
+            "lineHeight": "18.2px",
+            "height": "34px",
+            "padding": "6px 10px",
+            "borderRadius": "9px"
+          }
+        ]
+      },
+      {
+        "name": "品牌",
+        "from": ".gt-brands",
+        "properties": [
+          "gap",
+          "display"
+        ],
+        "expected": [
+          {
+            "gap": "4px",
+            "display": "grid"
+          }
+        ]
+      },
+      {
+        "name": "快捷日期",
+        "from": ".gt-quick",
+        "properties": [
+          "display",
+          "padding",
+          "borderRadius"
+        ],
+        "expected": [
+          {
+            "display": "grid",
+            "padding": "2px",
+            "borderRadius": "9px"
+          }
+        ]
+      },
+      {
+        "name": "应用",
+        "from": ".gt-actions button:last-child",
+        "properties": [
+          "fontFamily",
+          "fontSize",
+          "fontWeight",
+          "lineHeight",
+          "height",
+          "padding",
+          "borderRadius",
+          "backgroundColor",
+          "color"
+        ],
+        "expected": [
+          {
+            "fontFamily": "MiSans, sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "18px",
+            "height": "28px",
+            "padding": "0px 12px",
+            "borderRadius": "7px",
+            "backgroundColor": "rgb(102, 67, 239)",
+            "color": "rgb(255, 255, 255)"
+          }
+        ]
+      }
+    ],
+    "390": [
+      {
+        "name": "标题",
+        "from": "header b",
+        "properties": [
+          "fontFamily",
+          "fontSize",
+          "fontWeight",
+          "lineHeight"
+        ],
+        "expected": [
+          {
+            "fontFamily": "MiSans, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "500",
+            "lineHeight": "20px"
+          }
+        ]
+      },
+      {
+        "name": "副标题",
+        "from": "header small",
+        "properties": [
+          "fontFamily",
+          "fontSize",
+          "fontWeight",
+          "lineHeight"
+        ],
+        "expected": [
+          {
+            "fontFamily": "MiSans, sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "400",
+            "lineHeight": "15px"
+          }
+        ]
+      },
+      {
+        "name": "日期栏",
+        "from": ".gt-period",
+        "properties": [
+          "columnGap",
+          "padding",
+          "height"
+        ],
+        "expected": [
+          {
+            "columnGap": "8px",
+            "padding": "6px 16px",
+            "height": "48px"
+          }
+        ]
+      },
+      {
+        "name": "日期选项",
+        "from": ".gt-period button[aria-pressed=true]",
+        "properties": [
+          "fontFamily",
+          "fontSize",
+          "fontWeight",
+          "lineHeight",
+          "height",
+          "padding",
+          "borderRadius",
+          "backgroundColor",
+          "color"
+        ],
+        "expected": [
+          {
+            "fontFamily": "MiSans, sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "500",
+            "lineHeight": "14.4px",
+            "height": "27px",
+            "padding": "0px 6px",
+            "borderRadius": "30px",
+            "backgroundColor": "rgb(102, 67, 239)",
+            "color": "rgb(255, 255, 255)"
+          }
+        ]
+      },
+      {
+        "name": "筛选按钮",
+        "from": ".gt-period>button",
+        "properties": [
+          "height",
+          "padding",
+          "borderRadius",
+          "width"
+        ],
+        "expected": [
+          {
+            "height": "27px",
+            "padding": "0px",
+            "borderRadius": "14px",
+            "width": "38px"
+          }
+        ]
+      },
+      {
+        "name": "筛选面板",
+        "from": "dialog form",
+        "properties": [
+          "rowGap",
+          "padding"
+        ],
+        "expected": [
+          {
+            "rowGap": "10px",
+            "padding": "15px"
+          }
+        ]
+      },
+      {
+        "name": "查询和门店",
+        "from": ".gt-scope [role=combobox]",
+        "properties": [
+          "fontFamily",
+          "fontSize",
+          "fontWeight",
+          "lineHeight",
+          "height",
+          "padding",
+          "borderRadius"
+        ],
+        "expected": [
+          {
+            "fontFamily": "MiSans, system-ui, sans-serif",
+            "fontSize": "13px",
+            "fontWeight": "500",
+            "lineHeight": "18.2px",
+            "height": "34px",
+            "padding": "6px 10px",
+            "borderRadius": "9px"
+          },
+          {
+            "fontFamily": "MiSans, system-ui, sans-serif",
+            "fontSize": "13px",
+            "fontWeight": "500",
+            "lineHeight": "18.2px",
+            "height": "34px",
+            "padding": "6px 10px",
+            "borderRadius": "9px"
+          }
+        ]
+      },
+      {
+        "name": "品牌",
+        "from": ".gt-brands",
+        "properties": [
+          "gap",
+          "display"
+        ],
+        "expected": [
+          {
+            "gap": "4px",
+            "display": "grid"
+          }
+        ]
+      },
+      {
+        "name": "快捷日期",
+        "from": ".gt-quick",
+        "properties": [
+          "display",
+          "padding",
+          "borderRadius"
+        ],
+        "expected": [
+          {
+            "display": "grid",
+            "padding": "2px",
+            "borderRadius": "9px"
+          }
+        ]
+      },
+      {
+        "name": "应用",
+        "from": ".gt-actions button:last-child",
+        "properties": [
+          "fontFamily",
+          "fontSize",
+          "fontWeight",
+          "lineHeight",
+          "height",
+          "padding",
+          "borderRadius",
+          "backgroundColor",
+          "color"
+        ],
+        "expected": [
+          {
+            "fontFamily": "MiSans, sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "18px",
+            "height": "28px",
+            "padding": "0px 12px",
+            "borderRadius": "7px",
+            "backgroundColor": "rgb(102, 67, 239)",
+            "color": "rgb(255, 255, 255)"
+          }
+        ]
+      }
+    ],
+    "1360": [
+      {
+        "name": "标题",
+        "from": "header b",
+        "properties": [
+          "fontFamily",
+          "fontSize",
+          "fontWeight",
+          "lineHeight"
+        ],
+        "expected": [
+          {
+            "fontFamily": "MiSans, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "500",
+            "lineHeight": "20px"
+          }
+        ]
+      },
+      {
+        "name": "副标题",
+        "from": "header small",
+        "properties": [
+          "fontFamily",
+          "fontSize",
+          "fontWeight",
+          "lineHeight"
+        ],
+        "expected": [
+          {
+            "fontFamily": "MiSans, sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "400",
+            "lineHeight": "15px"
+          }
+        ]
+      },
+      {
+        "name": "日期栏",
+        "from": ".gt-period",
+        "properties": [
+          "columnGap",
+          "padding",
+          "height"
+        ],
+        "expected": [
+          {
+            "columnGap": "8px",
+            "padding": "6px 16px",
+            "height": "48px"
+          }
+        ]
+      },
+      {
+        "name": "日期选项",
+        "from": ".gt-period button[aria-pressed=true]",
+        "properties": [
+          "fontFamily",
+          "fontSize",
+          "fontWeight",
+          "lineHeight",
+          "height",
+          "padding",
+          "borderRadius",
+          "backgroundColor",
+          "color"
+        ],
+        "expected": [
+          {
+            "fontFamily": "MiSans, sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "500",
+            "lineHeight": "14.4px",
+            "height": "27px",
+            "padding": "0px 6px",
+            "borderRadius": "30px",
+            "backgroundColor": "rgb(102, 67, 239)",
+            "color": "rgb(255, 255, 255)"
+          }
+        ]
+      },
+      {
+        "name": "筛选按钮",
+        "from": ".gt-period>button",
+        "properties": [
+          "height",
+          "padding",
+          "borderRadius",
+          "width"
+        ],
+        "expected": [
+          {
+            "height": "27px",
+            "padding": "0px",
+            "borderRadius": "14px",
+            "width": "38px"
+          }
+        ]
+      },
+      {
+        "name": "筛选面板",
+        "from": "dialog form",
+        "properties": [
+          "rowGap",
+          "padding"
+        ],
+        "expected": [
+          {
+            "rowGap": "10px",
+            "padding": "15px"
+          }
+        ]
+      },
+      {
+        "name": "查询和门店",
+        "from": ".gt-scope [role=combobox]",
+        "properties": [
+          "fontFamily",
+          "fontSize",
+          "fontWeight",
+          "lineHeight",
+          "height",
+          "padding",
+          "borderRadius"
+        ],
+        "expected": [
+          {
+            "fontFamily": "MiSans, system-ui, sans-serif",
+            "fontSize": "13px",
+            "fontWeight": "500",
+            "lineHeight": "18.2px",
+            "height": "34px",
+            "padding": "6px 10px",
+            "borderRadius": "9px"
+          },
+          {
+            "fontFamily": "MiSans, system-ui, sans-serif",
+            "fontSize": "13px",
+            "fontWeight": "500",
+            "lineHeight": "18.2px",
+            "height": "34px",
+            "padding": "6px 10px",
+            "borderRadius": "9px"
+          }
+        ]
+      },
+      {
+        "name": "品牌",
+        "from": ".gt-brands",
+        "properties": [
+          "gap",
+          "display"
+        ],
+        "expected": [
+          {
+            "gap": "6px",
+            "display": "flex"
+          }
+        ]
+      },
+      {
+        "name": "快捷日期",
+        "from": ".gt-quick",
+        "properties": [
+          "display",
+          "padding",
+          "borderRadius"
+        ],
+        "expected": [
+          {
+            "display": "flex",
+            "padding": "2px",
+            "borderRadius": "9px"
+          }
+        ]
+      },
+      {
+        "name": "应用",
+        "from": ".gt-actions button:last-child",
+        "properties": [
+          "fontFamily",
+          "fontSize",
+          "fontWeight",
+          "lineHeight",
+          "height",
+          "padding",
+          "borderRadius",
+          "backgroundColor",
+          "color"
+        ],
+        "expected": [
+          {
+            "fontFamily": "MiSans, sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "18px",
+            "height": "28px",
+            "padding": "0px 12px",
+            "borderRadius": "7px",
+            "backgroundColor": "rgb(102, 67, 239)",
+            "color": "rgb(255, 255, 255)"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -109,7 +109,7 @@ body:has(.gt-pane dialog[open]){overflow:hidden}
 .gt-filter-title button{font-size:20px;width:26px;height:26px;border-radius:8px}
 .gt-scope>span{color:var(--sub);font-size:13px}
 .gt-scope>span small{font-size:11px;margin:0}
-.gt-scope [role=combobox]{min-height:32px;border-radius:7px;padding:5px 8px}
+/* Form selectors inherit the shared .gt-choice metrics. */
 .gt-brands{display:flex;gap:6px;flex-wrap:wrap}
 .gt-brands button{border:1px solid var(--edge);border-radius:7px;padding:0 7px;min-height:32px;white-space:nowrap}
 .gt-brands button[aria-pressed=true]{border-color:var(--violet);font-weight:600}

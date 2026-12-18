@@ -1,0 +1,8 @@
+[
+  {"name":"标题行高","role":"标题","property":"lineHeight","wrong":"21px","fix":"复用第三屏标题样式，保留 14px 字号和 500 字重。不要用正文的行高覆盖标题。"},
+  {"name":"筛选间距","role":"日期栏","property":"columnGap","wrong":"9px","fix":"日期轨和筛选按钮之间使用 8px 间距，两侧各留 16px。不要再给按钮加外边距。"},
+  {"name":"按钮高度","role":"应用","property":"height","wrong":"32px","fix":"恢复紧凑筛选的操作按钮。品牌标签可以高 32px，不能把同一高度套到应用按钮上。"},
+  {"name":"按钮底色","role":"应用","property":"backgroundColor","wrong":"#0000ff","fix":"沿用已确认的主操作紫色与白字。浅色和深色都保留这组主操作配色。"},
+  {"name":"按钮圆角","role":"应用","property":"borderRadius","wrong":"9px","fix":"9px 是下拉框圆角。应用按钮应使用自己的 7px 圆角。"},
+  {"name":"按钮字重","role":"应用","property":"fontWeight","wrong":"400","fix":"应用按钮用 MiSans 600，保留 12px 字号和 18px 行高，避免被正文样式覆盖。"}
+]

@@ -16,7 +16,7 @@ description: 面向 AI 时代软件开发的专业 UI Skill。按 Leego Design U
 > 2026-11-13：V49 为整页外观的历史基础，默认整页跟随系统明暗；禁止固定黑导航＋白工作台。GeeTimer 第三屏按下方 3.6 模板执行。
 
 
-Design Standard: Leego Design UI · Standard ID: leego-design-ui · Version: 3.6.2
+Design Standard: Leego Design UI · Standard ID: leego-design-ui · Version: 3.7.0
 
 图标与第三方 Logo 的分辨率、体积和按需读取见 [图标浏览规格](references/icon-delivery.md)。
 
@@ -31,6 +31,12 @@ Design Standard: Leego Design UI · Standard ID: leego-design-ui · Version: 3.6
 ## 当前统一基线
 
 [业务插图与调用](references/illustrations.md) 已纳入官方图标目录。视频与大尺寸讲解用 illustration.*，提供 blue、amber、mint。小尺寸客服入口用 ui.customer-headset 的 outline 或 solid。按稳定 ID 查询 assets/icon-library.json，云端先核对 stable 及目录 SHA-256，再按需读取。原图、产品、品牌及 Bot 身份保持独立。
+
+**生成和验收共用一套规则。** 先读[五步规范与例外处理](references/design-limits.md)，再按平台选择模板。检查[标准与反例](assets/third-pane/review.html)及所选类型的禁用做法与验收要求。反例仅用于测试，禁止复制到业务界面。
+
+**已确认的尺寸不能在业务页重新定义。** 先选类型和相同角色，再用对应公共组件及主题。字号、行高、字重成组复用。区分按钮可见尺寸与点击范围。公共间距按 assets/tokens.json 的用途选，已确认的专用组件以其对应案例为准，禁止就近取整、页面覆盖或把桌面尺寸直接用于原生端。
+
+**交付前对照实际渲染。** Web 按[跨页检查方法](references/render-review.md)对照已确认基准与新页面。相同状态、主题、视口下检查关键角色，报告具体属性和差值。第三屏必须同时检查收起筛选、打开筛选与自定义日期。发现偏差先修实现，禁用候选页面自动更新基准。未运行或没有匹配基准的页面须明确标出。原生端用相应平台的布局测量和字号缩放测试。
 
 **规范和案例同步维护。** 每次修改交互标准，必须同步对应的可运行案例、目录说明、预览及验收脚本，复用同一组件。更新前核对案例，交付时记录版本、状态与实测差异。第三屏先打开 [V63 交互案例](assets/third-pane/index.html)，再按下方组件实现，完成后对照案例逐项检查。
 
@@ -57,6 +63,9 @@ Design Standard: Leego Design UI · Standard ID: leego-design-ui · Version: 3.6
 2. 资料充分直接给简短 Design Read 并执行；缺少会改变结构、业务范围或验收的关键决定才问，每轮最多3题，给推荐及影响。不问可查事实，不重复批准已明确方向。
 3. 只审阅/诊断时只读；设计、修复、升级请求先检查再实施，不强制先交审计等待下一轮。UI修改保留后台接口、业务规则、权限与数据协议，不顺手扩展业务能力。
 4. 按平台→任务→对象规模→频率→证据需求选一个主模板，最多一个支持模板。继承已有设计文档；没有且确需保存约定时使用 `.leego-ui/system.md`。详见 [问诊方法](references/ui-design-method.md)、[方向与交付](references/ui-delivery-workflow.md)、[模板](assets/template-patterns.json)。局部修复不必读取完整模板库。
+   - 新页面、改版和评审先运行 `node scripts/page-reference.mjs web`（按端替换为 mobile、tablet 或 website），按任务选型，再追加主模板 ID 和可选辅助 ID。脚本缺失时按相同字段直接读模板 JSON。先看对应案例与项目已认可的同类页，再动手。交付附类型 ID、参考链接和复用范围。
+   - 同类页共用框架、组件和状态行为，业务字段、权限、数据与操作按当前任务确定。例如仓库第三屏用 `geetimer-third-pane` 锁定顶部、筛选与加载，正文按需引用 `resource-summary-ledger`，不照搬经营指标。仅有相似类型时标明借用部分及差异。没有合适类型时沿用公共标准，标明待确认的新增模式，不硬套或直接晋升为标准。
+   - 实现后逐项核对 structure、interactions、responsiveRules、requiredStates、antiPatterns 和 acceptance。对照实际页面记录偏差、未验证项、例外依据和测试证据。公共组件问题在共享源修复并复查同类入口。只选中模板不能宣称验收通过。
 5. 用户已认可的交互预览是设计依据；按任务读取[已认可交互与版本取舍](references/approved-interactions.md)，后续明确修订优先。不重复问方向，不只还原静态终态，也不把预览认可当原生实现或发布通过。
 
 ## 按需读取，不叠加全部流程

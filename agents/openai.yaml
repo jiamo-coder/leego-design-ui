@@ -4,7 +4,7 @@ interface:
   display_name: "Leego Design UI"
   short_description: "固定菜单与Tab键位，跨端状态连续；先读项目、做减法、验证交付"
   brand_color: "#3F67E8"
-  default_prompt: "使用 $leego-design-ui 每次调用先查固定更新源并核验版本与资源，离线回退，禁止降级。规范与运行案例同步更新，先对照 assets/third-pane/index.html。仅自定义日期展开月历。筛选统一复用 LeegoSelect 与 RangeCalendar。所有第三屏强制 V63 两行顶部，禁止混入业务下划线 Tab，运行 check-third-pane.mjs 中的浏览器检查。先读 workspace-v58.md，复用 ThirdPane.tsx 和 pane.css，核验日期、筛选和局部加载。按当前请求审计、设计或实现 UI。先读当前实现与已确认方向；区分Web侧栏与原生App的Tab、图标、键盘、安全区和抽屉契约，复用组件并减少重复。验证任务状态与真实反馈，保留业务接口与权限；不把静态校验当运行验收。"
+  default_prompt: "使用 $leego-design-ui 每次调用先查固定更新源并核验版本，按五步规范选型、读取反例并验证实际页面与资源，离线回退，禁止降级。规范与运行案例同步更新，先对照 assets/third-pane/index.html。仅自定义日期展开月历。筛选统一复用 LeegoSelect 与 RangeCalendar。所有第三屏强制 V63 两行顶部，禁止混入业务下划线 Tab，运行 check-third-pane.mjs 中的浏览器检查。先读 workspace-v58.md，复用 ThirdPane.tsx 和 pane.css，核验日期、筛选和局部加载。按当前请求审计、设计或实现 UI。先读当前实现与已确认方向；区分Web侧栏与原生App的Tab、图标、键盘、安全区和抽屉契约，复用组件并减少重复。验证任务状态与真实反馈，保留业务接口与权限；不把静态校验当运行验收。"
 
 policy:
   allow_implicit_invocation: true

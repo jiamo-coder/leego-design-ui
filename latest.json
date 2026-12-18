@@ -2,15 +2,47 @@
   "standard": {
     "name": "Leego Design UI",
     "id": "leego-design-ui",
-    "version": "3.6.2",
+    "version": "3.7.0",
     "updated": "2026-12-19"
   },
   "tokenVersion": "2.29.1",
   "channel": "stable",
-  "generatedAt": "2026-12-18T16:41:25.023Z",
+  "generatedAt": "2026-12-18T17:52:12.968Z",
   "trustedOrigin": "https://raw.githubusercontent.com",
   "resources": {
     "extensionFiles": {
+      "references/design-limits.md": {
+        "url": "https://raw.githubusercontent.com/jiamo-coder/leego-design-ui/main/references/design-limits.md",
+        "sha256": "991437b6798e001bbd0941c7ad96b6206ff1d45289141babbd14a29255b9b472"
+      },
+      "assets/third-pane/review.html": {
+        "url": "https://raw.githubusercontent.com/jiamo-coder/leego-design-ui/main/assets/third-pane/review.html",
+        "sha256": "dc55a0408f8b388cd11bd9617452a8b731fa0f132a860b6b7b2b3c2306f19cb0"
+      },
+      "assets/third-pane/limits.json": {
+        "url": "https://raw.githubusercontent.com/jiamo-coder/leego-design-ui/main/assets/third-pane/limits.json",
+        "sha256": "89cdbf0bcfa2de2ae6b31e0f4546a101c0fe1ddcc983eb9225e7fd6978675855"
+      },
+      "references/render-review.md": {
+        "url": "https://raw.githubusercontent.com/jiamo-coder/leego-design-ui/main/references/render-review.md",
+        "sha256": "a407d9b02fa0bd2e0c71bef1f5b1727d558386773705f32b73ee2874552d1be4"
+      },
+      "assets/third-pane/baseline.json": {
+        "url": "https://raw.githubusercontent.com/jiamo-coder/leego-design-ui/main/assets/third-pane/baseline.json",
+        "sha256": "04dd65d37449a78a352b2b2b4797435d7564fc837d7733f66edb529fec178cd3"
+      },
+      "scripts/page-reference.mjs": {
+        "url": "https://raw.githubusercontent.com/jiamo-coder/leego-design-ui/main/scripts/page-reference.mjs",
+        "sha256": "a3597b09d9a79c910d5b9c1a3d13f5cc43a53aa64c19cf34a3fe68862cfd0d34"
+      },
+      "scripts/compare-page.mjs": {
+        "url": "https://raw.githubusercontent.com/jiamo-coder/leego-design-ui/main/scripts/compare-page.mjs",
+        "sha256": "9e8bb27cd360952db543e7e68f4213f92df669c9bd393132ab9185b993c99930"
+      },
+      "scripts/test-page-standards.mjs": {
+        "url": "https://raw.githubusercontent.com/jiamo-coder/leego-design-ui/main/scripts/test-page-standards.mjs",
+        "sha256": "82ccfc2ca4576943b9ec327bc0fcbaf9aafeb5ed25cd8685931a335bed53348d"
+      },
       "assets/third-pane/case.jsx": {
         "url": "https://raw.githubusercontent.com/jiamo-coder/leego-design-ui/main/assets/third-pane/case.jsx",
         "sha256": "03dd26717962d3ef7fbbebd514493ffbc9133a54ced83c19eb7edc8aaac08c10"
@@ -21,11 +53,11 @@
       },
       "assets/third-pane/index.html": {
         "url": "https://raw.githubusercontent.com/jiamo-coder/leego-design-ui/main/assets/third-pane/index.html",
-        "sha256": "f6b8913c6872f664a81781253c46fd7f600c7223919b2622571009085b5e597e"
+        "sha256": "abe3aaaa96b66a06208a38cdc984df26eb34954a7a4ac836d81d735231729d93"
       },
       "scripts/check-third-pane.mjs": {
         "url": "https://raw.githubusercontent.com/jiamo-coder/leego-design-ui/main/scripts/check-third-pane.mjs",
-        "sha256": "ae5848d5c895469f59d292649591eec2592dca308a0663dffd26817404e1e1b3"
+        "sha256": "25dca53e0ff80963309127461f2690658949f2d304f59dee5452258753859a78"
       },
       "scripts/check-latest.mjs": {
         "url": "https://raw.githubusercontent.com/jiamo-coder/leego-design-ui/main/scripts/check-latest.mjs",
@@ -33,7 +65,7 @@
       },
       "agents/openai.yaml": {
         "url": "https://raw.githubusercontent.com/jiamo-coder/leego-design-ui/main/agents/openai.yaml",
-        "sha256": "3fce1de55b103c6eacd89787dbd6d433bf4dce57a514f9efaaf223e18ca66036"
+        "sha256": "93461d02b00e30b8ba44435ec64713d6e41b30d8f707ffefe9a02473f0c169ef"
       },
       "references/illustrations.md": {
         "url": "https://raw.githubusercontent.com/jiamo-coder/leego-design-ui/main/references/illustrations.md",
@@ -57,7 +89,7 @@
       },
       "assets/third-pane/pane.css": {
         "url": "https://raw.githubusercontent.com/jiamo-coder/leego-design-ui/main/assets/third-pane/pane.css",
-        "sha256": "431d65ed75730553cb0c0ef6f75cd42e4be19e2585f9a736f2f401b9f246c2c0"
+        "sha256": "e88a3874f83d160d74dba90f8f55cc2cb396e45e2c5fb4c3aaab75b41547c88d"
       },
       "assets/icons/common-icons.ts": {
         "url": "https://raw.githubusercontent.com/jiamo-coder/leego-design-ui/main/assets/icons/common-icons.ts",
@@ -75,11 +107,11 @@
     "thirdPane": {
       "example": {
         "url": "https://raw.githubusercontent.com/jiamo-coder/leego-design-ui/main/assets/third-pane/index.html",
-        "sha256": "f6b8913c6872f664a81781253c46fd7f600c7223919b2622571009085b5e597e"
+        "sha256": "abe3aaaa96b66a06208a38cdc984df26eb34954a7a4ac836d81d735231729d93"
       },
       "audit": {
         "url": "https://raw.githubusercontent.com/jiamo-coder/leego-design-ui/main/scripts/check-third-pane.mjs",
-        "sha256": "ae5848d5c895469f59d292649591eec2592dca308a0663dffd26817404e1e1b3"
+        "sha256": "25dca53e0ff80963309127461f2690658949f2d304f59dee5452258753859a78"
       },
       "reference": {
         "url": "https://raw.githubusercontent.com/jiamo-coder/leego-design-ui/main/WORKSPACE_V58.md",
@@ -91,7 +123,7 @@
       },
       "styles": {
         "url": "https://raw.githubusercontent.com/jiamo-coder/leego-design-ui/main/assets/third-pane/pane.css",
-        "sha256": "431d65ed75730553cb0c0ef6f75cd42e4be19e2585f9a736f2f401b9f246c2c0"
+        "sha256": "e88a3874f83d160d74dba90f8f55cc2cb396e45e2c5fb4c3aaab75b41547c88d"
       }
     },
     "workspaceV58": {
@@ -2402,11 +2434,11 @@
     },
     "changelog": {
       "url": "https://raw.githubusercontent.com/jiamo-coder/leego-design-ui/main/CHANGELOG.md",
-      "sha256": "e376a0d19a9db721f0ded4a973ff9e5d5d50df7a17b662c5e83c3d4aad73fa52"
+      "sha256": "5c29583d2da3477589bb14744f5d4985d78b48fd24d0b6a49eb38d9246b6afc3"
     },
     "skillSnapshot": {
       "url": "https://raw.githubusercontent.com/jiamo-coder/leego-design-ui/main/SKILL.md",
-      "sha256": "b8c911396329c7b94217d65707aec33802632144183b9d447d232a6bd12a8eba"
+      "sha256": "f6c41104677f12b41e7854294c0854929b88fb239a3f6ed270fdf7e6868de473"
     },
     "typographyResearch": {
       "url": "https://raw.githubusercontent.com/jiamo-coder/leego-design-ui/main/TYPOGRAPHY_RESEARCH_2026.md",
@@ -3714,7 +3746,7 @@
     },
     "package": {
       "url": "https://igoodthings.qiaokiai.com/skills/leego-design-ui/site/downloads/leego-design-ui.zip",
-      "sha256": "c359ad415b4f61be95d8690afd52320a582fc10d9580a296ae58aea89a5363d4"
+      "sha256": "a75f9d86d1a5e1048346dbb6625605279083164038f10cda3f8b29c4bf9944ab"
     }
   },
   "compatibility": {
