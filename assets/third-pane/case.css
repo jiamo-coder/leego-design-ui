@@ -1,0 +1,15 @@
+:root{color-scheme:light dark;font:14px MiSans,system-ui,sans-serif;background:light-dark(#faf9f6,#151418);color:light-dark(#252329,#f7f5ff)}
+body{margin:0}
+main{margin:auto;max-width:1480px;padding:0 clamp(12px,3vw,54px)}
+.case-heading,.case-controls,.case-note{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.case-heading{padding:18px 0;border-bottom:1px solid light-dark(#e6e4dd,#38363d);justify-content:space-between}
+.case-heading span,.case-note,small{font-size:12px;color:light-dark(#696474,#bbb5c7);font-weight:400}
+.case-controls{padding:16px 0}
+.case-controls h1{font-size:21px;margin:0 auto 0 0;font-weight:600}
+.case-controls>button{background:light-dark(white,#28262e);color:inherit;border:1px solid light-dark(#e1dee5,#47434d);font:inherit;border-radius:20px;padding:7px 12px;cursor:pointer}
+.case-controls>button{background:light-dark(#28252c,#f4f1fc);color:light-dark(white,#24222a)}
+.case-note{padding:12px 0;justify-content:space-between}
+output{color:light-dark(#5939cf,#c8b5ff);font-weight:600}
+@media(max-width:600px){.case-controls h1{width:100%}.case-controls>button{font-size:12px;padding:6px 9px}.case-controls{gap:6px;padding:10px 0}.case-heading{padding:10px 0}}
+.case-controls .gt-choice button{border-radius:20px;padding-inline:12px}
+@media(max-width:600px){.case-controls .gt-choice{font-size:12px}.case-controls .gt-choice button{padding-inline:8px}}

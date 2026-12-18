@@ -13,10 +13,10 @@ description: 面向 AI 时代软件开发的专业 UI Skill。按 Leego Design U
 统一账户弹层（2026-11-18）：所有小字辈软件与 Geetimer 使用 [账户三层弹层](references/account-overlay-stack.md)：头像锚定菜单 → 居中账户与设置 → 同框外观四模式卡。账户设置不使用业务右侧抽屉；真实权限与本机保存状态必须如实反馈。
 
 
-> 2026-11-13：V49 为整页外观的历史基础，默认整页跟随系统明暗；禁止固定黑导航＋白工作台。GeeTimer 第三屏按下方 3.5 模板执行。
+> 2026-11-13：V49 为整页外观的历史基础，默认整页跟随系统明暗；禁止固定黑导航＋白工作台。GeeTimer 第三屏按下方 3.6 模板执行。
 
 
-Design Standard: Leego Design UI · Standard ID: leego-design-ui · Version: 3.5.0
+Design Standard: Leego Design UI · Standard ID: leego-design-ui · Version: 3.6.2
 
 图标与第三方 Logo 的分辨率、体积和按需读取见 [图标浏览规格](references/icon-delivery.md)。
 
@@ -32,11 +32,17 @@ Design Standard: Leego Design UI · Standard ID: leego-design-ui · Version: 3.5
 
 [业务插图与调用](references/illustrations.md) 已纳入官方图标目录。视频与大尺寸讲解用 illustration.*，提供 blue、amber、mint。小尺寸客服入口用 ui.customer-headset 的 outline 或 solid。按稳定 ID 查询 assets/icon-library.json，云端先核对 stable 及目录 SHA-256，再按需读取。原图、产品、品牌及 Bot 身份保持独立。
 
-涉及第三屏、Tab、日期、筛选或 Loading，先读 [GeeTimer 线上基线](references/workspace-v58.md)，直接复用 [第三屏模板](assets/third-pane/ThirdPane.tsx) 和 [样式](assets/third-pane/pane.css)。有网络时运行 `node scripts/check-latest.mjs thirdPane.reference thirdPane.component thirdPane.styles`。先区分固定业务导航、正文分析维度、快照和区间查询。禁止自行重画 Tab、替换波形或显示虚假日期。按文末检查表实测并交代页面、状态、偏差及原因。
+**规范和案例同步维护。** 每次修改交互标准，必须同步对应的可运行案例、目录说明、预览及验收脚本，复用同一组件。更新前核对案例，交付时记录版本、状态与实测差异。第三屏先打开 [V63 交互案例](assets/third-pane/index.html)，再按下方组件实现，完成后对照案例逐项检查。
+
+**第三屏筛选使用 Leego 自有控件。** 统一复用 ThirdPane.tsx 的 LeegoSelect 和 RangeCalendar。范围、品牌、门店等选项使用同主题列表和选中勾。默认紧凑展示查询内容、品牌多选、联动门店与快捷日期，仅选自定义才展开内嵌双端点月历。Web 禁止回退到系统 select 和 date 弹窗。打开筛选后再运行一次顶部检查，验证取消不提交、跨月、不可选日期和键盘操作。
+
+**所有第三屏强制执行 GeeTimer V63 顶部。** 生成、修改、审阅都复用 ThirdPaneHeader 和 gt-period，先标题及实际范围，再单行胶囊和独立筛选，分隔线以下才允许业务 Tab。禁止插入下划线、卡片标题、额外工具行或用页面导航替代。无日期业务换成同形真实选项，纯资料无切换时只留标题。每个入口在浏览器执行 [顶部检查](scripts/check-third-pane.mjs)，未通过不得宣称符合规范。
+
+涉及第三屏、Tab、日期、筛选或 Loading，先读 [GeeTimer V63 基线](references/workspace-v58.md)，直接复用 [第三屏模板](assets/third-pane/ThirdPane.tsx) 和 [样式](assets/third-pane/pane.css)。有网络时运行 `node scripts/check-latest.mjs thirdPane.reference thirdPane.component thirdPane.styles`。先区分固定业务导航、正文分析维度、快照和区间查询。禁止自行重画 Tab、替换波形或显示虚假日期。按文末检查表实测并交代页面、状态、偏差及原因。
 
 官网先按阅读任务选择连续阅读或章节演示。嵌入 PPT、三维场景、键盘导航和移动降级见 [企业官网标准](references/website-standard.md) 第 11–13 节。
 
-第三屏、Bot、看板优先执行 [工作台 3.5](references/workspace-v58.md)。固定头部，加载只占正文，区分同查询刷新与切换范围；验收数据卡片进入对话、筛选草稿与授权撤回。
+第三屏、Bot、看板优先执行 [工作台 3.6](references/workspace-v58.md)。固定头部，加载只占正文，区分同查询刷新与切换范围；验收数据卡片进入对话、筛选草稿与授权撤回。
 
 所有新建和改版界面遵循 [3.1.0 开发接入标准](references/developer-baseline.md)，覆盖登录前后整页外观、四模式和 MiSans 商用接入。
 
